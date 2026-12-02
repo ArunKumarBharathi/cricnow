@@ -1,0 +1,13 @@
+{
+  "name": "CricNow",
+  "short_name": "CricNow",
+  "description": "Live cricket scores, series, fixtures, results and full scorecards.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#06090E",
+  "theme_color": "#06090E",
+  "icons": [
+    { "src": "/favicon.svg", "type": "image/svg+xml", "sizes": "any", "purpose": "any" },
+    { "src": "/apple-touch-icon.svg", "type": "image/svg+xml", "sizes": "180x180" }
+  ]
+}

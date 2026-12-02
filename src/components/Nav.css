@@ -1,0 +1,114 @@
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--void);
+  border-bottom: 1px solid var(--edge);
+}
+
+.nav__inner {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  height: 64px;
+}
+
+.nav__brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-right: auto;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  font-variation-settings: 'wdth' 106, 'wght' 700;
+}
+
+.nav__brand-accent { color: var(--peri); }
+
+.nav__mark {
+  flex-shrink: 0;
+  display: block;
+}
+
+.nav__links {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.nav__link {
+  padding: 7px 13px;
+  border-radius: var(--radius-pill);
+  font-size: 14px;
+  letter-spacing: -0.02em;
+  color: var(--dim);
+  transition: color 0.18s var(--ease), background 0.18s var(--ease);
+}
+
+.nav__link:hover { color: var(--text); background: rgba(255, 255, 255, 0.04); }
+
+.nav__link.is-active {
+  color: var(--peri);
+  background: rgba(155, 169, 255, 0.11);
+  font-variation-settings: 'wght' 700;
+  box-shadow: var(--drop);
+}
+
+/* Hamburger — two bars that cross when open. */
+.nav__toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 38px;
+  height: 38px;
+  padding: 0 8px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--edge);
+}
+
+.nav__toggle span {
+  display: block;
+  height: 1.5px;
+  background: var(--text);
+  border-radius: 2px;
+  transition: transform 0.2s var(--ease), opacity 0.2s var(--ease);
+}
+
+.nav__toggle[aria-expanded='true'] span:first-child { transform: translateY(3.25px) rotate(45deg); }
+.nav__toggle[aria-expanded='true'] span:last-child { transform: translateY(-3.25px) rotate(-45deg); }
+
+@media (max-width: 620px) {
+  .nav__toggle { display: flex; }
+
+  .nav__links {
+    position: absolute;
+    top: 64px;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 2px;
+    padding: 10px 16px 16px;
+    background: var(--panel);
+    border-bottom: 1px solid var(--edge);
+    display: none;
+  }
+
+  .nav__links.is-open { display: flex; }
+  .nav__link { padding: 11px 14px; }
+}
+
+/* "CricNow" is one word. The brand is a flex row (for the mark), so without
+   this wrapper the text node and the accent span become separate flex items
+   and the 9px gap lands between them, rendering "Cric Now". Wrapping them
+   makes one flex item; `inline` (blockified here) keeps the two runs on one
+   line so assistive tech and copy-paste also read "CricNow". */
+.nav__wordmark {
+  display: inline;
+  white-space: nowrap;
+}
+
+/* Brand left, links centre-right, theme + hamburger pinned right. */
+.nav__links { margin-left: auto; }

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="CricNow">
+  <defs>
+    <linearGradient id="ball" x1="0.2" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#C3CCFF"/>
+      <stop offset="1" stop-color="#7C8CEE"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#0C121B"/>
+  <!-- One bold shape so it still reads at 16px: a cricket ball with its seam. -->
+  <circle cx="32" cy="32" r="19" fill="url(#ball)"/>
+  <!-- seam -->
+  <path d="M21.5 20.2C26 25 28.4 31.3 28.4 38.2c0 2.3-.3 4.5-.8 6.6"
+        fill="none" stroke="#0C121B" stroke-width="3" stroke-linecap="round"/>
+  <!-- stitches -->
+  <g stroke="#0C121B" stroke-width="2.3" stroke-linecap="round" opacity=".92">
+    <path d="M28.8 24.1l4.6-1.9M30.8 29.1l5-1.3M31.8 34.4l5.1-.6M31.8 39.8l5 .2"/>
+  </g>
+</svg>

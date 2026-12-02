@@ -1,0 +1,20 @@
+.sdet__back {
+  display: inline-block;
+  margin-bottom: 11px;
+  color: var(--dim);
+  transition: color 0.18s var(--ease);
+}
+
+.sdet__back:hover { color: var(--peri); }
+
+.sdet__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.sdet__live { margin-bottom: 30px; }
+
+.sdet__tabs { margin-bottom: 18px; }

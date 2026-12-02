@@ -1,0 +1,32 @@
+.foot {
+  margin-top: 56px;
+  border-top: 1px solid var(--hair);
+}
+
+.foot__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-top: 18px;
+  padding-bottom: 26px;
+}
+
+.foot__link {
+  color: var(--dim);
+  border-bottom: 1px solid var(--edge);
+}
+
+.foot__link:hover { color: var(--peri); border-color: var(--peri); }
+
+.foot__chip {
+  padding: 4px 10px;
+  border: 1px solid var(--hair);
+  border-radius: var(--radius-pill);
+}
+
+.foot__chip.is-spent {
+  color: var(--rose);
+  border-color: rgba(255, 125, 148, 0.3);
+}

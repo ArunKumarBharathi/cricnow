@@ -2,23 +2,53 @@ name: CI
 
 on:
   push:
-    branches:
-    - main
+    branches: [main]
+  pull_request:
 
 jobs:
-  firebase-deploy:
-
+  build:
     runs-on: ubuntu-latest
-
     steps:
-    - uses: actions/checkout@master
-    - uses: actions/setup-node@master
-      with:
-        node-version: '12.x'
-    - run: npm install
-    - run: npm run build --prod
-    - uses: w9jds/firebase-action@master
-      with:
-        args: deploy --only hosting
-      env:
-        FIREBASE_TOKEN: ${{ secrets.FIREBASE_TOKEN }}
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm audit --audit-level=high
+      - name: Build
+        # VITE_* values are inlined at build time, so the key must exist here.
+        # With no key set the build still succeeds and ships sample data.
+        env:
+          VITE_CRICAPI_KEY: ${{ secrets.VITE_CRICAPI_KEY }}
+        run: npm run build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: dist
+          retention-days: 7
+
+  deploy:
+    # Only deploy main, and only when the service account secret is present.
+    needs: build
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - name: Build
+        env:
+          VITE_CRICAPI_KEY: ${{ secrets.VITE_CRICAPI_KEY }}
+        run: npm run build
+      - name: Deploy to cricnow.web.app
+        uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          repoToken: ${{ secrets.GITHUB_TOKEN }}
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          projectId: mygym-8a504
+          target: cricnow
+          channelId: live

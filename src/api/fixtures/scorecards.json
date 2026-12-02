@@ -1,0 +1,3773 @@
+{
+ "d449cbe5-5940-48be-ac10-db232597448a": [
+  {
+   "batting": [
+    {
+     "batsman": {
+      "id": "f316bd12-5bc2-40a5-ab4a-c74ce3e061a7",
+      "name": "Usman Khawaja"
+     },
+     "dismissal": "bowled",
+     "bowler": {
+      "id": "e4273bb6-76a4-45c6-a0ed-a5b6541039db",
+      "name": "R Ashwin"
+     },
+     "dismissal-text": "b R Ashwin",
+     "r": 16,
+     "b": 32,
+     "4s": 0,
+     "6s": 0,
+     "sr": 50.0
+    },
+    {
+     "batsman": {
+      "id": "5fa0572e-af5f-433f-84e2-398fc455c58d",
+      "name": "Travis Head"
+     },
+     "dismissal": "lbw",
+     "bowler": {
+      "id": "e4273bb6-76a4-45c6-a0ed-a5b6541039db",
+      "name": "R Ashwin"
+     },
+     "dismissal-text": "lbw b R Ashwin",
+     "r": 17,
+     "b": 20,
+     "4s": 0,
+     "6s": 1,
+     "sr": 85.0
+    },
+    {
+     "batsman": {
+      "id": "18d6d641-ff7f-4034-bbaa-f1f8e07fb1bf",
+      "name": "Marnus Labuschagne"
+     },
+     "dismissal": "bowled",
+     "bowler": {
+      "id": "df1945d7-0fd4-4d03-bae6-d0145d982a89",
+      "name": "Mohammed Siraj"
+     },
+     "dismissal-text": "b Mohammed Siraj",
+     "r": 65,
+     "b": 71,
+     "4s": 8,
+     "6s": 0,
+     "sr": 91.55
+    },
+    {
+     "batsman": {
+      "id": "9a90a979-caaa-4467-9136-26fa40e34817",
+      "name": "Steve Smith"
+     },
+     "dismissal": "bowled",
+     "bowler": {
+      "id": "9d42adda-9ad8-4490-955b-428fdc0a3bd2",
+      "name": "Akash Deep"
+     },
+     "dismissal-text": "b Akash Deep",
+     "r": 49,
+     "b": 56,
+     "4s": 4,
+     "6s": 1,
+     "sr": 87.5
+    },
+    {
+     "batsman": {
+      "id": "6701ff74-129a-46b8-8756-519ca3e4f39c",
+      "name": "Cameron Green"
+     },
+     "dismissal": "caught",
+     "bowler": {
+      "id": "df1945d7-0fd4-4d03-bae6-d0145d982a89",
+      "name": "Mohammed Siraj"
+     },
+     "dismissal-text": "c Mohammed Siraj b Mohammed Siraj",
+     "r": 24,
+     "b": 27,
+     "4s": 1,
+     "6s": 1,
+     "sr": 88.89
+    },
+    {
+     "batsman": {
+      "id": "aaa9bd55-c173-459d-b96f-fd11a453258d",
+      "name": "Alex Carey"
+     },
+     "dismissal": "lbw",
+     "bowler": {
+      "id": "552ea2fa-54cd-46ab-99aa-ccd3bcf031a2",
+      "name": "Ravindra Jadeja"
+     },
+     "dismissal-text": "lbw b Ravindra Jadeja",
+     "r": 36,
+     "b": 74,
+     "4s": 2,
+     "6s": 1,
+     "sr": 48.65
+    },
+    {
+     "batsman": {
+      "id": "10ec95bb-ce02-4a08-80aa-b3d898c160c9",
+      "name": "Mitchell Starc"
+     },
+     "dismissal": "caught",
+     "bowler": {
+      "id": "df1945d7-0fd4-4d03-bae6-d0145d982a89",
+      "name": "Mohammed Siraj"
+     },
+     "dismissal-text": "c Rishabh Pant b Mohammed Siraj",
+     "r": 78,
+     "b": 145,
+     "4s": 10,
+     "6s": 2,
+     "sr": 53.79
+    },
+    {
+     "batsman": {
+      "id": "3a0cda5c-f6c3-492b-825e-d08c18dd1629",
+      "name": "Pat Cummins"
+     },
+     "dismissal": "caught",
+     "bowler": {
+      "id": "9d42adda-9ad8-4490-955b-428fdc0a3bd2",
+      "name": "Akash Deep"
+     },
+     "dismissal-text": "c Shubman Gill b Akash Deep",
+     "r": 25,
+     "b": 30,
+     "4s": 2,
+     "6s": 0,
+     "sr": 83.33
+    },
+    {
+     "batsman": {
+      "id": "d0b9057a-86e6-400d-abdc-ae8cb35a9916",
+      "name": "Nathan Lyon"
+     },
+     "dismissal": "stumped",
+     "bowler": {
+      "id": "e4273bb6-76a4-45c6-a0ed-a5b6541039db",
+      "name": "R Ashwin"
+     },
+     "dismissal-text": "st Rishabh Pant b R Ashwin",
+     "r": 80,
+     "b": 96,
+     "4s": 1,
+     "6s": 0,
+     "sr": 83.33
+    },
+    {
+     "batsman": {
+      "id": "2eed464e-4b6d-492f-8f05-a75daa08694e",
+      "name": "Josh Hazlewood"
+     },
+     "dismissal": "caught",
+     "bowler": {
+      "id": "9d42adda-9ad8-4490-955b-428fdc0a3bd2",
+      "name": "Akash Deep"
+     },
+     "dismissal-text": "c R Ashwin b Akash Deep",
+     "r": 18,
+     "b": 31,
+     "4s": 1,
+     "6s": 1,
+     "sr": 58.06
+    }
+   ],
+   "bowling": [
+    {
+     "bowler": {
+      "id": "552ea2fa-54cd-46ab-99aa-ccd3bcf031a2",
+      "name": "Ravindra Jadeja"
+     },
+     "o": 53.8,
+     "m": 3,
+     "r": 198,
+     "w": 1,
+     "nb": 0,
+     "wd": 0,
+     "eco": 3.68
+    },
+    {
+     "bowler": {
+      "id": "e4273bb6-76a4-45c6-a0ed-a5b6541039db",
+      "name": "R Ashwin"
+     },
+     "o": 26.7,
+     "m": 3,
+     "r": 90,
+     "w": 3,
+     "nb": 0,
+     "wd": 1,
+     "eco": 3.37
+    },
+    {
+     "bowler": {
+      "id": "538d2ca5-c39e-458d-add1-e08f4db3353b",
+      "name": "Jasprit Bumrah"
+     },
+     "o": 13.3,
+     "m": 3,
+     "r": 42,
+     "w": 0,
+     "nb": 0,
+     "wd": 1,
+     "eco": 3.16
+    },
+    {
+     "bowler": {
+      "id": "df1945d7-0fd4-4d03-bae6-d0145d982a89",
+      "name": "Mohammed Siraj"
+     },
+     "o": 10.1,
+     "m": 3,
+     "r": 26,
+     "w": 3,
+     "nb": 1,
+     "wd": 1,
+     "eco": 2.57
+    },
+    {
+     "bowler": {
+      "id": "9d42adda-9ad8-4490-955b-428fdc0a3bd2",
+      "name": "Akash Deep"
+     },
+     "o": 24.5,
+     "m": 2,
+     "r": 49,
+     "w": 3,
+     "nb": 0,
+     "wd": 0,
+     "eco": 2.0
+    }
+   ],
+   "catching": [
+    {
+     "catcher": {
+      "id": "df1945d7-0fd4-4d03-bae6-d0145d982a89",
+      "name": "Mohammed Siraj"
+     },
+     "catch": 1,
+     "stumped": 0,
+     "runout": 0
+    },
+    {
+     "catcher": {
+      "id": "b4982012-27c2-48db-b813-f4891e582618",
+      "name": "Rishabh Pant"
+     },
+     "catch": 1,
+     "stumped": 1,
+     "runout": 0
+    },
+    {
+     "catcher": {
+      "id": "c8b6d4ce-71c1-4ec6-a738-fa3cc3598730",
+      "name": "Shubman Gill"
+     },
+     "catch": 1,
+     "stumped": 0,
+     "runout": 0
+    },
+    {
+     "catcher": {
+      "id": "e4273bb6-76a4-45c6-a0ed-a5b6541039db",
+      "name": "R Ashwin"
+     },
+     "catch": 1,
+     "stumped": 0,
+     "runout": 0
+    }
+   ],
+   "extras": {
+    "r": 4,
+    "b": 2,
+    "lb": 1,
+    "w": 1,
+    "nb": 0,
+    "p": 0
+   },
+   "totals": {
+    "R": 412,
+    "O": 128.4,
+    "W": 10,
+    "RR": 3.21
+   },
+   "inning": "Australia Inning 1"
+  },
+  {
+   "batting": [
+    {
+     "batsman": {
+      "id": "08f7b606-f7a1-4351-8b06-13ade7281269",
+      "name": "Rohit Sharma"
+     },
+     "dismissal": "bowled",
+     "bowler": {
+      "id": "d0b9057a-86e6-400d-abdc-ae8cb35a9916",
+      "name": "Nathan Lyon"
+     },
+     "dismissal-text": "b Nathan Lyon",
+     "r": 69,
+     "b": 92,
+     "4s": 2,
+     "6s": 3,
+     "sr": 75.0
+    },
+    {
+     "batsman": {
+      "id": "c2ba1e29-4baf-473a-8039-f769dcd6a6bc",
+      "name": "Yashasvi Jaiswal"
+     },
+     "dismissal": "bowled",
+     "bowler": {
+      "id": "d0b9057a-86e6-400d-abdc-ae8cb35a9916",
+      "name": "Nathan Lyon"
+     },
+     "dismissal-text": "b Nathan Lyon",
+     "r": 50,
+     "b": 75,
+     "4s": 1,
+     "6s": 2,
+     "sr": 66.67
+    },
+    {
+     "batsman": {
+      "id": "c8b6d4ce-71c1-4ec6-a738-fa3cc3598730",
+      "name": "Shubman Gill"
+     },
+     "dismissal": "bowled",
+     "bowler": {
+      "id": "10ec95bb-ce02-4a08-80aa-b3d898c160c9",
+      "name": "Mitchell Starc"
+     },
+     "dismissal-text": "b Mitchell Starc",
+     "r": 10,
+     "b": 13,
+     "4s": 1,
+     "6s": 0,
+     "sr": 76.92
+    },
+    {
+     "batsman": {
+      "id": "dd77e6d5-26dc-435f-a620-2323102ed9c7",
+      "name": "Virat Kohli"
+     },
+     "dismissal": "caught",
+     "bowler": {
+      "id": "2eed464e-4b6d-492f-8f05-a75daa08694e",
+      "name": "Josh Hazlewood"
+     },
+     "dismissal-text": "c Usman Khawaja b Josh Hazlewood",
+     "r": 14,
+     "b": 23,
+     "4s": 1,
+     "6s": 1,
+     "sr": 60.87
+    },
+    {
+     "batsman": {
+      "id": "b4982012-27c2-48db-b813-f4891e582618",
+      "name": "Rishabh Pant"
+     },
+     "dismissal": "lbw",
+     "bowler": {
+      "id": "2eed464e-4b6d-492f-8f05-a75daa08694e",
+      "name": "Josh Hazlewood"
+     },
+     "dismissal-text": "lbw b Josh Hazlewood",
+     "r": 17,
+     "b": 32,
+     "4s": 2,
+     "6s": 1,
+     "sr": 53.12
+    },
+    {
+     "batsman": {
+      "id": "38b57649-a1f1-46c6-b80c-768ab2d24aa0",
+      "name": "KL Rahul"
+     },
+     "dismissal": "bowled",
+     "bowler": {
+      "id": "2bfd06cc-9073-43f4-957e-f95e10803728",
+      "name": "Scott Boland"
+     },
+     "dismissal-text": "b Scott Boland",
+     "r": 75,
+     "b": 81,
+     "4s": 3,
+     "6s": 0,
+     "sr": 92.59
+    },
+    {
+     "batsman": {
+      "id": "552ea2fa-54cd-46ab-99aa-ccd3bcf031a2",
+      "name": "Ravindra Jadeja"
+     },
+     "r": 50,
+     "b": 92,
+     "4s": 3,
+     "6s": 2,
+     "sr": 54.35
+    },
+    {
+     "batsman": {
+      "id": "e4273bb6-76a4-45c6-a0ed-a5b6541039db",
+      "name": "R Ashwin"
+     },
+     "r": 75,
+     "b": 108,
+     "4s": 9,
+     "6s": 3,
+     "sr": 69.44
+    }
+   ],
+   "bowling": [
+    {
+     "bowler": {
+      "id": "10ec95bb-ce02-4a08-80aa-b3d898c160c9",
+      "name": "Mitchell Starc"
+     },
+     "o": 28.3,
+     "m": 2,
+     "r": 121,
+     "w": 1,
+     "nb": 1,
+     "wd": 1,
+     "eco": 4.28
+    },
+    {
+     "bowler": {
+      "id": "3a0cda5c-f6c3-492b-825e-d08c18dd1629",
+      "name": "Pat Cummins"
+     },
+     "o": 18.9,
+     "m": 2,
+     "r": 94,
+     "w": 0,
+     "nb": 0,
+     "wd": 0,
+     "eco": 4.97
+    },
+    {
+     "bowler": {
+      "id": "d0b9057a-86e6-400d-abdc-ae8cb35a9916",
+      "name": "Nathan Lyon"
+     },
+     "o": 22.2,
+     "m": 2,
+     "r": 46,
+     "w": 2,
+     "nb": 0,
+     "wd": 1,
+     "eco": 2.07
+    },
+    {
+     "bowler": {
+      "id": "2eed464e-4b6d-492f-8f05-a75daa08694e",
+      "name": "Josh Hazlewood"
+     },
+     "o": 9.2,
+     "m": 0,
+     "r": 31,
+     "w": 2,
+     "nb": 0,
+     "wd": 1,
+     "eco": 3.37
+    },
+    {
+     "bowler": {
+      "id": "2bfd06cc-9073-43f4-957e-f95e10803728",
+      "name": "Scott Boland"
+     },
+     "o": 23.6,
+     "m": 3,
+     "r": 65,
+     "w": 1,
+     "nb": 1,
+     "wd": 0,
+     "eco": 2.75
+    }
+   ],
+   "catching": [
+    {
+     "catcher": {
+      "id": "f316bd12-5bc2-40a5-ab4a-c74ce3e061a7",
+      "name": "Usman Khawaja"
+     },
+     "catch": 1,
+     "stumped": 0,
+     "runout": 0
+    }
+   ],
+   "extras": {
+    "r": 4,
+    "b": 1,
+    "lb": 1,
+    "w": 2,
+    "nb": 0,
+    "p": 0
+   },
+   "totals": {
+    "R": 364,
+    "O": 102.2,
+    "W": 6,
+    "RR": 3.56
+   },
+   "inning": "India Inning 1"
+  }
+ ],
+ "16126aa5-1f2a-4a8d-8ac6-b8caef9c53c0": [
+  {
+   "batting": [
+    {
+     "batsman": {
+      "id": "8da49d24-e44b-439c-b689-3d489bec6093",
+      "name": "Josh Philippe"
+     },
+     "dismissal": "caught",
+     "bowler": {
+      "id": "9408abc7-cb36-4039-b001-ceb6e09c376b",
+      "name": "Mark Steketee"
+     },
+     "dismissal-text": "c Marcus Stoinis b Mark Steketee",
+     "r": 16,
+     "b": 12,
+     "4s": 1,
+     "6s": 1,
+     "sr": 133.33
+    },
+    {
+     "batsman": {
+      "id": "5dc01dfd-7113-4575-95b8-f4bd122df6a2",
+      "name": "Jack Edwards"
+     },
+     "dismissal": "caught",
+     "bowler": {
+      "id": "8db4591a-d80a-48b1-844c-6a2d6c934035",
+      "name": "Brody Couch"
+     },
+     "dismissal-text": "c Brody Couch b Brody Couch",
+     "r": 7,
+     "b": 5,
+     "4s": 1,
+     "6s": 0,
+     "sr": 140.0
+    },
+    {
+     "batsman": {
+      "id": "e4b97544-2640-4a0d-acda-fe25888b6ef1",
+      "name": "Moises Henriques"
+     },
+     "dismissal": "caught",
+     "bowler": {
+      "id": "8db4591a-d80a-48b1-844c-6a2d6c934035",
+      "name": "Brody Couch"
+     },
+     "dismissal-text": "c Mark Steketee b Brody Couch",
+     "r": 15,
+     "b": 7,
+     "4s": 1,
+     "6s": 1,
+     "sr": 214.29
+    },
+    {
+     "batsman": {
+      "id": "2f3912a3-ef4e-491b-a259-90a061756346",
+      "name": "Daniel Hughes"
+     },
+     "dismissal": "caught",
+     "bowler": {
+      "id": "3fe2d23c-f65d-4451-b0b2-659bb280e060",
+      "name": "Adam Zampa"
+     },
+     "dismissal-text": "c Beau Webster b Adam Zampa",
+     "r": 57,
+     "b": 42,
+     "4s": 1,
+     "6s": 2,
+     "sr": 135.71
+    },
+    {
+     "batsman": {
+      "id": "d29101e8-9a04-47d6-aed4-04d06e3fd399",
+      "name": "Jordan Silk"
+     },
+     "dismissal": "lbw",
+     "bowler": {
+      "id": "0d9d9d2f-9d8d-4a69-8223-f001f245dfe9",
+      "name": "Peter Siddle"
+     },
+     "dismissal-text": "lbw b Peter Siddle",
+     "r": 28,
+     "b": 21,
+     "4s": 1,
+     "6s": 0,
+     "sr": 133.33
+    },
+    {
+     "batsman": {
+      "id": "aebcd76a-caaa-481e-9c8b-34de3e2ac1e1",
+      "name": "Sean Abbott"
+     },
+     "r": 38,
+     "b": 19,
+     "4s": 1,
+     "6s": 1,
+     "sr": 200.0
+    },
+    {
+     "batsman": {
+      "id": "975a7666-acff-47b5-bee8-7464ee1d50f0",
+      "name": "Hayden Kerr"
+     },
+     "r": 12,
+     "b": 7,
+     "4s": 0,
+     "6s": 1,
+     "sr": 171.43
+    }
+   ],
+   "bowling": [
+    {
+     "bowler": {
+      "id": "9408abc7-cb36-4039-b001-ceb6e09c376b",
+      "name": "Mark Steketee"
+     },
+     "o": 4,
+     "m": 1,
+     "r": 39,
+     "w": 1,
+     "nb": 0,
+     "wd": 0,
+     "eco": 9.75
+    },
+    {
+     "bowler": {
+      "id": "3fe2d23c-f65d-4451-b0b2-659bb280e060",
+      "name": "Adam Zampa"
+     },
+     "o": 4,
+     "m": 0,
+     "r": 28,
+     "w": 1,
+     "nb": 0,
+     "wd": 0,
+     "eco": 7.0
+    },
+    {
+     "bowler": {
+      "id": "0d9d9d2f-9d8d-4a69-8223-f001f245dfe9",
+      "name": "Peter Siddle"
+     },
+     "o": 4,
+     "m": 0,
+     "r": 28,
+     "w": 1,
+     "nb": 0,
+     "wd": 1,
+     "eco": 7.0
+    },
+    {
+     "bowler": {
+      "id": "a75ef0ec-8cff-42bd-a21b-9de5cb96fcc0",
+      "name": "Usama Mir"
+     },
+     "o": 4,
+     "m": 0,
+     "r": 35,
+     "w": 0,
+     "nb": 0,
+     "wd": 2,
+     "eco": 8.75
+    },
+    {
+     "bowler": {
+      "id": "8db4591a-d80a-48b1-844c-6a2d6c934035",
+      "name": "Brody Couch"
+     },
+     "o": 4,
+     "m": 0,
+     "r": 40,
+     "w": 2,
+     "nb": 0,
+     "wd": 2,
+     "eco": 10.0
+    }
+   ],
+   "catching": [
+    {
+     "catcher": {
+      "id": "27535b63-7cbb-4f63-ae4a-517f62b6cac6",
+      "name": "Marcus Stoinis"
+     },
+     "catch": 1,
+     "stumped": 0,
+     "runout": 0
+    },
+    {
+     "catcher": {
+      "id": "8db4591a-d80a-48b1-844c-6a2d6c934035",
+      "name": "Brody Couch"
+     },
+     "catch": 1,
+     "stumped": 0,
+     "runout": 0
+    },
+    {
+     "catcher": {
+      "id": "9408abc7-cb36-4039-b001-ceb6e09c376b",
+      "name": "Mark Steketee"
+     },
+     "catch": 1,
+     "stumped": 0,
+     "runout": 0
+    },
+    {
+     "catcher": {
+      "id": "7ff5536f-a91e-4684-b513-bf06d7f8fe68",
+      "name": "Beau Webster"
+     },
+     "catch": 1,
+     "stumped": 0,
+     "runout": 0
+    }
+   ],
+   "extras": {
+    "r": 13,
+    "b": 3,
+    "lb": 2,
+    "w": 8,
+    "nb": 0,
+    "p": 0
+   },
+   "totals": {
+    "R": 186,
+    "O": 20,
+    "W": 5,
+    "RR": 9.3
+   },
+   "inning": "Sydney Sixers Inning 1"
+  },
+  {
+   "batting": [
+    {
+     "batsman": {
+      "id": "27535b63-7cbb-4f63-ae4a-517f62b6cac6",
+      "name": "Marcus Stoinis"
+     },
+     "dismissal": "run out",
+     "dismissal-text": "run out (Moises Henriques)",
+     "r": 53,
+     "b": 35,
+     "4s": 2,
+     "6s": 0,
+     "sr": 151.43
+    },
+    {
+     "batsman": {
+      "id": "a3d8c1b3-284f-4032-aeae-c2180def095e",
+      "name": "Glenn Maxwell"
+     },
+     "dismissal": "lbw",
+     "bowler": {
+      "id": "fb759e85-80c9-425f-bad1-2bfba13071b3",
+      "name": "Lloyd Pope"
+     },
+     "dismissal-text": "lbw b Lloyd Pope",
+     "r": 6,
+     "b": 5,
+     "4s": 0,
+     "6s": 1,
+     "sr": 120.0
+    },
+    {
+     "batsman": {
+      "id": "7ff5536f-a91e-4684-b513-bf06d7f8fe68",
+      "name": "Beau Webster"
+     },
+     "dismissal": "caught",
+     "bowler": {
+      "id": "fb759e85-80c9-425f-bad1-2bfba13071b3",
+      "name": "Lloyd Pope"
+     },
+     "dismissal-text": "c Mitchell Perry b Lloyd Pope",
+     "r": 5,
+     "b": 3,
+     "4s": 1,
+     "6s": 0,
+     "sr": 166.67
+    },
+    {
+     "batsman": {
+      "id": "4226e20d-9eca-4bf4-a6ac-3d9cebf3d5e6",
+      "name": "Hilton Cartwright"
+     },
+     "dismissal": "stumped",
+     "bowler": {
+      "id": "8773a9e9-ac8a-41aa-b051-7c467e92074b",
+      "name": "Ben Dwarshuis"
+     },
+     "dismissal-text": "st Josh Philippe b Ben Dwarshuis",
+     "r": 7,
+     "b": 4,
+     "4s": 0,
+     "6s": 1,
+     "sr": 175.0
+    },
+    {
+     "batsman": {
+      "id": "6922cb93-aaec-4d15-a9ad-7caf5f94f7c6",
+      "name": "Joe Clarke"
+     },
+     "r": 21,
+     "b": 11,
+     "4s": 2,
+     "6s": 1,
+     "sr": 190.91
+    },
+    {
+     "batsman": {
+      "id": "0c16ddcd-8ce9-484b-8d71-39127797f0cd",
+      "name": "Tom Curran"
+     },
+     "r": 45,
+     "b": 32,
+     "4s": 1,
+     "6s": 0,
+     "sr": 140.62
+    }
+   ],
+   "bowling": [
+    {
+     "bowler": {
+      "id": "975a7666-acff-47b5-bee8-7464ee1d50f0",
+      "name": "Hayden Kerr"
+     },
+     "o": 4,
+     "m": 0,
+     "r": 34,
+     "w": 0,
+     "nb": 0,
+     "wd": 2,
+     "eco": 8.5
+    },
+    {
+     "bowler": {
+      "id": "8773a9e9-ac8a-41aa-b051-7c467e92074b",
+      "name": "Ben Dwarshuis"
+     },
+     "o": 4,
+     "m": 0,
+     "r": 26,
+     "w": 1,
+     "nb": 0,
+     "wd": 0,
+     "eco": 6.5
+    },
+    {
+     "bowler": {
+      "id": "2116c737-360b-40fc-9683-3cda8f9df81a",
+      "name": "Todd Murphy"
+     },
+     "o": 4,
+     "m": 0,
+     "r": 38,
+     "w": 0,
+     "nb": 0,
+     "wd": 0,
+     "eco": 9.5
+    },
+    {
+     "bowler": {
+      "id": "fb759e85-80c9-425f-bad1-2bfba13071b3",
+      "name": "Lloyd Pope"
+     },
+     "o": 2.4,
+     "m": 0,
+     "r": 21,
+     "w": 2,
+     "nb": 0,
+     "wd": 0,
+     "eco": 8.75
+    },
+    {
+     "bowler": {
+      "id": "1cc2eb18-f47b-49a7-a72e-9987e4e334a8",
+      "name": "Mitchell Perry"
+     },
+     "o": 1.6,
+     "m": 0,
+     "r": 15,
+     "w": 0,
+     "nb": 0,
+     "wd": 1,
+     "eco": 9.38
+    }
+   ],
+   "catching": [
+    {
+     "catcher": {
+      "id": "e4b97544-2640-4a0d-acda-fe25888b6ef1",
+      "name": "Moises Henriques"
+     },
+     "catch": 0,
+     "stumped": 0,
+     "runout": 1
+    },
+    {
+     "catcher": {
+      "id": "1cc2eb18-f47b-49a7-a72e-9987e4e334a8",
+      "name": "Mitchell Perry"
+     },
+     "catch": 1,
+     "stumped": 0,
+     "runout": 0
+    },
+    {
+     "catcher": {
+      "id": "8da49d24-e44b-439c-b689-3d489bec6093",
+      "name": "Josh Philippe"
+     },
+     "catch": 0,
+     "stumped": 1,
+     "runout": 0
+    }
+   ],
+   "extras": {
+    "r": 12,
+    "b": 2,
+    "lb": 0,
+    "w": 9,
+    "nb": 1,
+    "p": 0
+   },
+   "totals": {
+    "R": 149,
+    "O": 16,
+    "W": 4,
+    "RR": 9.31
+   },
+   "inning": "Melbourne Stars Inning 1"
+  }
+ ],
+ "58b9dee9-b674-441d-94cb-97ba84558c84": [
+  {
+   "batting": [
+    {
+     "batsman": {
+      "id": "63159158-7de8-402c-88cb-b8018fd10768",
+      "name": "Kusal Mendis"
+     },
+     "dismissal": "bowled",
+     "bowler": {
+      "id": "50b5db8d-fec7-4cc9-802f-26be79a174af",
+      "name": "Juan James"
+     },
+     "dismissal-text": "b Juan James",
+     "r": 6,
+     "b": 3,
+     "4s": 1,
+     "6s": 0,
+     "sr": 200.0
+    },
+    {
+     "batsman": {
+      "id": "a1c51c16-eb1c-4fab-9b61-27a2b732cb73",
+      "name": "Rilee Rossouw"
+     },
+     "dismissal": "bowled",
+     "bowler": {
+      "id": "774d9e58-a0a6-4264-a3cf-e5e4e61004c8",
+      "name": "Rashid Khan"
+     },
+     "dismissal-text": "b Rashid Khan",
+     "r": 18,
+     "b": 9,
+     "4s": 0,
+     "6s": 1,
+     "sr": 200.0
+    },
+    {
+     "batsman": {
+      "id": "0cfce2bb-ca0b-4c57-bb66-5d2c5c06bd95",
+      "name": "Will Jacks"
+     },
+     "r": 18,
+     "b": 10,
+     "4s": 1,
+     "6s": 1,
+     "sr": 180.0
+    },
+    {
+     "batsman": {
+      "id": "1e06028e-6225-449a-b80c-c92b55337634",
+      "name": "Theunis de Bruyn"
+     },
+     "r": 13,
+     "b": 8,
+     "4s": 1,
+     "6s": 0,
+     "sr": 162.5
+    }
+   ],
+   "bowling": [
+    {
+     "bowler": {
+      "id": "774d9e58-a0a6-4264-a3cf-e5e4e61004c8",
+      "name": "Rashid Khan"
+     },
+     "o": 4,
+     "m": 0,
+     "r": 22,
+     "w": 1,
+     "nb": 1,
+     "wd": 2,
+     "eco": 5.5
+    },
+    {
+     "bowler": {
+      "id": "1b074271-15a8-4f59-95f3-17262ce001ea",
+      "name": "Kagiso Rabada"
+     },
+     "o": 2.0,
+     "m": 0,
+     "r": 19,
+     "w": 0,
+     "nb": 0,
+     "wd": 2,
+     "eco": 9.5
+    },
+    {
+     "bowler": {
+      "id": "70a1b1f3-a098-47f7-8580-b639ad71ea04",
+      "name": "Trent Boult"
+     },
+     "o": 0.6,
+     "m": 1,
+     "r": 7,
+     "w": 0,
+     "nb": 0,
+     "wd": 0,
+     "eco": 11.67
+    },
+    {
+     "bowler": {
+      "id": "887e291f-e499-4c49-8374-f3555f16cb31",
+      "name": "Nuwan Thushara"
+     },
+     "o": 0.4,
+     "m": 0,
+     "r": 4,
+     "w": 0,
+     "nb": 1,
+     "wd": 1,
+     "eco": 10.0
+    },
+    {
+     "bowler": {
+      "id": "50b5db8d-fec7-4cc9-802f-26be79a174af",
+      "name": "Juan James"
+     },
+     "o": 0.3,
+     "m": 0,
+     "r": 2,
+     "w": 1,
+     "nb": 1,
+     "wd": 1,
+     "eco": 6.67
+    }
+   ],
+   "catching": [],
+   "extras": {
+    "r": 9,
+    "b": 1,
+    "lb": 3,
+    "w": 3,
+    "nb": 2,
+    "p": 0
+   },
+   "totals": {
+    "R": 64,
+    "O": 7.3,
+    "W": 2,
+    "RR": 8.77
+   },
+   "inning": "Pretoria Capitals Inning 1"
+  }
+ ],
+ "09b76c9d-45ae-4d6f-9756-a1bdceb3cb90": [
+  {
+   "batting": [
+    {
+     "batsman": {
+      "id": "f316bd12-5bc2-40a5-ab4a-c74ce3e061a7",
+      "name": "Usman Khawaja"
+     },
+     "dismissal": "bowled",
+     "bowler": {
+      "id": "e4273bb6-76a4-45c6-a0ed-a5b6541039db",
+      "name": "R Ashwin"
+     },
+     "dismissal-text": "b R Ashwin",
+     "r": 24,
+     "b": 33,
+     "4s": 1,
+     "6s": 0,
+     "sr": 72.73
+    },
+    {
+     "batsman": {
+      "id": "5fa0572e-af5f-433f-84e2-398fc455c58d",
+      "name": "Travis Head"
+     },
+     "dismissal": "stumped",
+     "bowler": {
+      "id": "538d2ca5-c39e-458d-add1-e08f4db3353b",
+      "name": "Jasprit Bumrah"
+     },
+     "dismissal-text": "st Rishabh Pant b Jasprit Bumrah",
+     "r": 16,
+     "b": 18,
+     "4s": 2,
+     "6s": 1,
+     "sr": 88.89
+    },
+    {
+     "batsman": {
+      "id": "18d6d641-ff7f-4034-bbaa-f1f8e07fb1bf",
+      "name": "Marnus Labuschagne"
+     },
+     "dismissal": "caught",
+     "bowler": {
+      "id": "538d2ca5-c39e-458d-add1-e08f4db3353b",
+      "name": "Jasprit Bumrah"
+     },
+     "dismissal-text": "c Rishabh Pant b Jasprit Bumrah",
+     "r": 22,
+     "b": 51,
+     "4s": 2,
+     "6s": 1,
+     "sr": 43.14
+    },
+    {
+     "batsman": {
+      "id": "9a90a979-caaa-4467-9136-26fa40e34817",
+      "name": "Steve Smith"
+     },
+     "dismissal": "caught",
+     "bowler": {
+      "id": "9d42adda-9ad8-4490-955b-428fdc0a3bd2",
+      "name": "Akash Deep"
+     },
+     "dismissal-text": "c Yashasvi Jaiswal b Akash Deep",
+     "r": 17,
+     "b": 32,
+     "4s": 2,
+     "6s": 1,
+     "sr": 53.12
+    },
+    {
+     "batsman": {
+      "id": "6701ff74-129a-46b8-8756-519ca3e4f39c",
+      "name": "Cameron Green"
+     },
+     "dismissal": "caught",
+     "bowler": {
+      "id": "e4273bb6-76a4-45c6-a0ed-a5b6541039db",
+      "name": "R Ashwin"
+     },
+     "dismissal-text": "c Akash Deep b R Ashwin",
+     "r": 11,
+     "b": 19,
+     "4s": 1,
+     "6s": 1,
+     "sr": 57.89
+    },
+    {
+     "batsman": {
+      "id": "aaa9bd55-c173-459d-b96f-fd11a453258d",
+      "name": "Alex Carey"
+     },
+     "dismissal": "stumped",
+     "bowler": {
+      "id": "538d2ca5-c39e-458d-add1-e08f4db3353b",
+      "name": "Jasprit Bumrah"
+     },
+     "dismissal-text": "st Rishabh Pant b Jasprit Bumrah",
+     "r": 24,
+     "b": 34,
+     "4s": 3,
+     "6s": 0,
+     "sr": 70.59
+    },
+    {
+     "batsman": {
+      "id": "10ec95bb-ce02-4a08-80aa-b3d898c160c9",
+      "name": "Mitchell Starc"
+     },
+     "dismissal": "bowled",
+     "bowler": {
+      "id": "552ea2fa-54cd-46ab-99aa-ccd3bcf031a2",
+      "name": "Ravindra Jadeja"
+     },
+     "dismissal-text": "b Ravindra Jadeja",
+     "r": 32,
+     "b": 45,
+     "4s": 4,
+     "6s": 0,
+     "sr": 71.11
+    },
+    {
+     "batsman": {
+      "id": "3a0cda5c-f6c3-492b-825e-d08c18dd1629",
+      "name": "Pat Cummins"
+     },
+     "dismissal": "bowled",
+     "bowler": {
+      "id": "df1945d7-0fd4-4d03-bae6-d0145d982a89",
+      "name": "Mohammed Siraj"
+     },
+     "dismissal-text": "b Mohammed Siraj",
+     "r": 60,
+     "b": 109,
+     "4s": 2,
+     "6s": 2,
+     "sr": 55.05
+    },
+    {
+     "batsman": {
+      "id": "d0b9057a-86e6-400d-abdc-ae8cb35a9916",
+      "name": "Nathan Lyon"
+     },
+     "dismissal": "bowled",
+     "bowler": {
+      "id": "552ea2fa-54cd-46ab-99aa-ccd3bcf031a2",
+      "name": "Ravindra Jadeja"
+     },
+     "dismissal-text": "b Ravindra Jadeja",
+     "r": 24,
+     "b": 26,
+     "4s": 3,
+     "6s": 0,
+     "sr": 92.31
+    },
+    {
+     "batsman": {
+      "id": "2eed464e-4b6d-492f-8f05-a75daa08694e",
+      "name": "Josh Hazlewood"
+     },
+     "dismissal": "lbw",
+     "bowler": {
+      "id": "df1945d7-0fd4-4d03-bae6-d0145d982a89",
+      "name": "Mohammed Siraj"
+     },
+     "dismissal-text": "lbw b Mohammed Siraj",
+     "r": 43,
+     "b": 103,
+     "4s": 4,
+     "6s": 0,
+     "sr": 41.75
+    }
+   ],
+   "bowling": [
+    {
+     "bowler": {
+      "id": "552ea2fa-54cd-46ab-99aa-ccd3bcf031a2",
+      "name": "Ravindra Jadeja"
+     },
+     "o": 23.4,
+     "m": 2,
+     "r": 78,
+     "w": 2,
+     "nb": 1,
+     "wd": 1,
+     "eco": 3.33
+    },
+    {
+     "bowler": {
+      "id": "e4273bb6-76a4-45c6-a0ed-a5b6541039db",
+      "name": "R Ashwin"
+     },
+     "o": 22.1,
+     "m": 3,
+     "r": 64,
+     "w": 2,
+     "nb": 0,
+     "wd": 0,
+     "eco": 2.9
+    },
+    {
+     "bowler": {
+      "id": "538d2ca5-c39e-458d-add1-e08f4db3353b",
+      "name": "Jasprit Bumrah"
+     },
+     "o": 17.9,
+     "m": 0,
+     "r": 54,
+     "w": 3,
+     "nb": 0,
+     "wd": 0,
+     "eco": 3.02
+    },
+    {
+     "bowler": {
+      "id": "df1945d7-0fd4-4d03-bae6-d0145d982a89",
+      "name": "Mohammed Siraj"
+     },
+     "o": 10.7,
+     "m": 1,
+     "r": 24,
+     "w": 2,
+     "nb": 0,
+     "wd": 1,
+     "eco": 2.24
+    },
+    {
+     "bowler": {
+      "id": "9d42adda-9ad8-4490-955b-428fdc0a3bd2",
+      "name": "Akash Deep"
+     },
+     "o": 15.0,
+     "m": 1,
+     "r": 51,
+     "w": 1,
+     "nb": 0,
+     "wd": 0,
+     "eco": 3.4
+    }
+   ],
+   "catching": [
+    {
+     "catcher": {
+      "id": "b4982012-27c2-48db-b813-f4891e582618",
+      "name": "Rishabh Pant"
+     },
+     "catch": 1,
+     "stumped": 2,
+     "runout": 0
+    },
+    {
+     "catcher": {
+      "id": "c2ba1e29-4baf-473a-8039-f769dcd6a6bc",
+      "name": "Yashasvi Jaiswal"
+     },
+     "catch": 1,
+     "stumped": 0,
+     "runout": 0
+    },
+    {
+     "catcher": {
+      "id": "9d42adda-9ad8-4490-955b-428fdc0a3bd2",
+      "name": "Akash Deep"
+     },
+     "catch": 1,
+     "stumped": 0,
+     "runout": 0
+    }
+   ],
+   "extras": {
+    "r": 14,
+    "b": 2,
+    "lb": 3,
+    "w": 8,
+    "nb": 1,
+    "p": 0
+   },
+   "totals": {
+    "R": 287,
+    "O": 89.1,
+    "W": 10,
+    "RR": 3.22
+   },
+   "inning": "Australia Inning 1"
+  },
+  {
+   "batting": [
+    {
+     "batsman": {
+      "id": "08f7b606-f7a1-4351-8b06-13ade7281269",
+      "name": "Rohit Sharma"
+     },
+     "dismissal": "lbw",
+     "bowler": {
+      "id": "2bfd06cc-9073-43f4-957e-f95e10803728",
+      "name": "Scott Boland"
+     },
+     "dismissal-text": "lbw b Scott Boland",
+     "r": 39,
+     "b": 88,
+     "4s": 0,
+     "6s": 1,
+     "sr": 44.32
+    },
+    {
+     "batsman": {
+      "id": "c2ba1e29-4baf-473a-8039-f769dcd6a6bc",
+      "name": "Yashasvi Jaiswal"
+     },
+     "dismissal": "lbw",
+     "bowler": {
+      "id": "2eed464e-4b6d-492f-8f05-a75daa08694e",
+      "name": "Josh Hazlewood"
+     },
+     "dismissal-text": "lbw b Josh Hazlewood",
+     "r": 26,
+     "b": 45,
+     "4s": 0,
+     "6s": 0,
+     "sr": 57.78
+    },
+    {
+     "batsman": {
+      "id": "c8b6d4ce-71c1-4ec6-a738-fa3cc3598730",
+      "name": "Shubman Gill"
+     },
+     "dismissal": "caught",
+     "bowler": {
+      "id": "2eed464e-4b6d-492f-8f05-a75daa08694e",
+      "name": "Josh Hazlewood"
+     },
+     "dismissal-text": "c Travis Head b Josh Hazlewood",
+     "r": 25,
+     "b": 40,
+     "4s": 3,
+     "6s": 0,
+     "sr": 62.5
+    },
+    {
+     "batsman": {
+      "id": "dd77e6d5-26dc-435f-a620-2323102ed9c7",
+      "name": "Virat Kohli"
+     },
+     "dismissal": "caught",
+     "bowler": {
+      "id": "3a0cda5c-f6c3-492b-825e-d08c18dd1629",
+      "name": "Pat Cummins"
+     },
+     "dismissal-text": "c Cameron Green b Pat Cummins",
+     "r": 48,
+     "b": 68,
+     "4s": 2,
+     "6s": 2,
+     "sr": 70.59
+    },
+    {
+     "batsman": {
+      "id": "b4982012-27c2-48db-b813-f4891e582618",
+      "name": "Rishabh Pant"
+     },
+     "dismissal": "caught",
+     "bowler": {
+      "id": "2eed464e-4b6d-492f-8f05-a75daa08694e",
+      "name": "Josh Hazlewood"
+     },
+     "dismissal-text": "c Scott Boland b Josh Hazlewood",
+     "r": 7,
+     "b": 14,
+     "4s": 0,
+     "6s": 0,
+     "sr": 50.0
+    },
+    {
+     "batsman": {
+      "id": "38b57649-a1f1-46c6-b80c-768ab2d24aa0",
+      "name": "KL Rahul"
+     },
+     "dismissal": "caught",
+     "bowler": {
+      "id": "d0b9057a-86e6-400d-abdc-ae8cb35a9916",
+      "name": "Nathan Lyon"
+     },
+     "dismissal-text": "c Nathan Lyon b Nathan Lyon",
+     "r": 35,
+     "b": 50,
+     "4s": 4,
+     "6s": 1,
+     "sr": 70.0
+    },
+    {
+     "batsman": {
+      "id": "552ea2fa-54cd-46ab-99aa-ccd3bcf031a2",
+      "name": "Ravindra Jadeja"
+     },
+     "dismissal": "stumped",
+     "bowler": {
+      "id": "2eed464e-4b6d-492f-8f05-a75daa08694e",
+      "name": "Josh Hazlewood"
+     },
+     "dismissal-text": "st Alex Carey b Josh Hazlewood",
+     "r": 56,
+     "b": 61,
+     "4s": 8,
+     "6s": 0,
+     "sr": 91.8
+    },
+    {
+     "batsman": {
+      "id": "e4273bb6-76a4-45c6-a0ed-a5b6541039db",
+      "name": "R Ashwin"
+     },
+     "dismissal": "bowled",
+     "bowler": {
+      "id": "2eed464e-4b6d-492f-8f05-a75daa08694e",
+      "name": "Josh Hazlewood"
+     },
+     "dismissal-text": "b Josh Hazlewood",
+     "r": 54,
+     "b": 63,
+     "4s": 2,
+     "6s": 0,
+     "sr": 85.71
+    },
+    {
+     "batsman": {
+      "id": "538d2ca5-c39e-458d-add1-e08f4db3353b",
+      "name": "Jasprit Bumrah"
+     },
+     "dismissal": "lbw",
+     "bowler": {
+      "id": "2bfd06cc-9073-43f4-957e-f95e10803728",
+      "name": "Scott Boland"
+     },
+     "dismissal-text": "lbw b Scott Boland",
+     "r": 13,
+     "b": 19,
+     "4s": 1,
+     "6s": 1,
+     "sr": 68.42
+    },
+    {
+     "batsman": {
+      "id": "df1945d7-0fd4-4d03-bae6-d0145d982a89",
+      "name": "Mohammed Siraj"
+     },
+     "dismissal": "stumped",
+     "bowler": {
+      "id": "d0b9057a-86e6-400d-abdc-ae8cb35a9916",
+      "name": "Nathan Lyon"
+     },
+     "dismissal-text": "st Alex Carey b Nathan Lyon",
+     "r": 29,
+     "b": 70,
+     "4s": 0,
+     "6s": 1,
+     "sr": 41.43
+    }
+   ],
+   "bowling": [
+    {
+     "bowler": {
+      "id": "10ec95bb-ce02-4a08-80aa-b3d898c160c9",
+      "name": "Mitchell Starc"
+     },
+     "o": 39.4,
+     "m": 0,
+     "r": 87,
+     "w": 0,
+     "nb": 0,
+     "wd": 0,
+     "eco": 2.21
+    },
+    {
+     "bowler": {
+      "id": "3a0cda5c-f6c3-492b-825e-d08c18dd1629",
+      "name": "Pat Cummins"
+     },
+     "o": 13.4,
+     "m": 2,
+     "r": 37,
+     "w": 1,
+     "nb": 0,
+     "wd": 0,
+     "eco": 2.76
+    },
+    {
+     "bowler": {
+      "id": "d0b9057a-86e6-400d-abdc-ae8cb35a9916",
+      "name": "Nathan Lyon"
+     },
+     "o": 11.5,
+     "m": 2,
+     "r": 54,
+     "w": 2,
+     "nb": 0,
+     "wd": 0,
+     "eco": 4.7
+    },
+    {
+     "bowler": {
+      "id": "2eed464e-4b6d-492f-8f05-a75daa08694e",
+      "name": "Josh Hazlewood"
+     },
+     "o": 12.3,
+     "m": 3,
+     "r": 66,
+     "w": 5,
+     "nb": 0,
+     "wd": 1,
+     "eco": 5.37
+    },
+    {
+     "bowler": {
+      "id": "2bfd06cc-9073-43f4-957e-f95e10803728",
+      "name": "Scott Boland"
+     },
+     "o": 20.8,
+     "m": 1,
+     "r": 87,
+     "w": 2,
+     "nb": 0,
+     "wd": 0,
+     "eco": 4.18
+    }
+   ],
+   "catching": [
+    {
+     "catcher": {
+      "id": "5fa0572e-af5f-433f-84e2-398fc455c58d",
+      "name": "Travis Head"
+     },
+     "catch": 1,
+     "stumped": 0,
+     "runout": 0
+    },
+    {
+     "catcher": {
+      "id": "6701ff74-129a-46b8-8756-519ca3e4f39c",
+      "name": "Cameron Green"
+     },
+     "catch": 1,
+     "stumped": 0,
+     "runout": 0
+    },
+    {
+     "catcher": {
+      "id": "2bfd06cc-9073-43f4-957e-f95e10803728",
+      "name": "Scott Boland"
+     },
+     "catch": 1,
+     "stumped": 0,
+     "runout": 0
+    },
+    {
+     "catcher": {
+      "id": "d0b9057a-86e6-400d-abdc-ae8cb35a9916",
+      "name": "Nathan Lyon"
+     },
+     "catch": 1,
+     "stumped": 0,
+     "runout": 0
+    },
+    {
+     "catcher": {
+      "id": "aaa9bd55-c173-459d-b96f-fd11a453258d",
+      "name": "Alex Carey"
+     },
+     "catch": 0,
+     "stumped": 2,
+     "runout": 0
+    }
+   ],
+   "extras": {
+    "r": 9,
+    "b": 1,
+    "lb": 2,
+    "w": 6,
+    "nb": 0,
+    "p": 0
+   },
+   "totals": {
+    "R": 341,
+    "O": 97.4,
+    "W": 10,
+    "RR": 3.5
+   },
+   "inning": "India Inning 1"
+  },
+  {
+   "batting": [
+    {
+     "batsman": {
+      "id": "f316bd12-5bc2-40a5-ab4a-c74ce3e061a7",
+      "name": "Usman Khawaja"
+     },
+     "dismissal": "caught",
+     "bowler": {
+      "id": "df1945d7-0fd4-4d03-bae6-d0145d982a89",
+      "name": "Mohammed Siraj"
+     },
+     "dismissal-text": "c Ravindra Jadeja b Mohammed Siraj",
+     "r": 24,
+     "b": 27,
+     "4s": 2,
+     "6s": 1,
+     "sr": 88.89
+    },
+    {
+     "batsman": {
+      "id": "5fa0572e-af5f-433f-84e2-398fc455c58d",
+      "name": "Travis Head"
+     },
+     "dismissal": "caught",
+     "bowler": {
+      "id": "e4273bb6-76a4-45c6-a0ed-a5b6541039db",
+      "name": "R Ashwin"
+     },
+     "dismissal-text": "c Ravindra Jadeja b R Ashwin",
+     "r": 26,
+     "b": 34,
+     "4s": 2,
+     "6s": 0,
+     "sr": 76.47
+    },
+    {
+     "batsman": {
+      "id": "18d6d641-ff7f-4034-bbaa-f1f8e07fb1bf",
+      "name": "Marnus Labuschagne"
+     },
+     "dismissal": "caught",
+     "bowler": {
+      "id": "e4273bb6-76a4-45c6-a0ed-a5b6541039db",
+      "name": "R Ashwin"
+     },
+     "dismissal-text": "c R Ashwin b R Ashwin",
+     "r": 22,
+     "b": 41,
+     "4s": 0,
+     "6s": 0,
+     "sr": 53.66
+    },
+    {
+     "batsman": {
+      "id": "9a90a979-caaa-4467-9136-26fa40e34817",
+      "name": "Steve Smith"
+     },
+     "dismissal": "caught",
+     "bowler": {
+      "id": "9d42adda-9ad8-4490-955b-428fdc0a3bd2",
+      "name": "Akash Deep"
+     },
+     "dismissal-text": "c Yashasvi Jaiswal b Akash Deep",
+     "r": 48,
+     "b": 99,
+     "4s": 0,
+     "6s": 0,
+     "sr": 48.48
+    },
+    {
+     "batsman": {
+      "id": "6701ff74-129a-46b8-8756-519ca3e4f39c",
+      "name": "Cameron Green"
+     },
+     "dismissal": "caught",
+     "bowler": {
+      "id": "df1945d7-0fd4-4d03-bae6-d0145d982a89",
+      "name": "Mohammed Siraj"
+     },
+     "dismissal-text": "c Shubman Gill b Mohammed Siraj",
+     "r": 19,
+     "b": 39,
+     "4s": 2,
+     "6s": 0,
+     "sr": 48.72
+    },
+    {
+     "batsman": {
+      "id": "aaa9bd55-c173-459d-b96f-fd11a453258d",
+      "name": "Alex Carey"
+     },
+     "dismissal": "lbw",
+     "bowler": {
+      "id": "552ea2fa-54cd-46ab-99aa-ccd3bcf031a2",
+      "name": "Ravindra Jadeja"
+     },
+     "dismissal-text": "lbw b Ravindra Jadeja",
+     "r": 11,
+     "b": 19,
+     "4s": 1,
+     "6s": 0,
+     "sr": 57.89
+    },
+    {
+     "batsman": {
+      "id": "10ec95bb-ce02-4a08-80aa-b3d898c160c9",
+      "name": "Mitchell Starc"
+     },
+     "dismissal": "caught",
+     "bowler": {
+      "id": "df1945d7-0fd4-4d03-bae6-d0145d982a89",
+      "name": "Mohammed Siraj"
+     },
+     "dismissal-text": "c Yashasvi Jaiswal b Mohammed Siraj",
+     "r": 33,
+     "b": 67,
+     "4s": 2,
+     "6s": 1,
+     "sr": 49.25
+    },
+    {
+     "batsman": {
+      "id": "3a0cda5c-f6c3-492b-825e-d08c18dd1629",
+      "name": "Pat Cummins"
+     },
+     "dismissal": "lbw",
+     "bowler": {
+      "id": "df1945d7-0fd4-4d03-bae6-d0145d982a89",
+      "name": "Mohammed Siraj"
+     },
+     "dismissal-text": "lbw b Mohammed Siraj",
+     "r": 38,
+     "b": 49,
+     "4s": 0,
+     "6s": 0,
+     "sr": 77.55
+    },
+    {
+     "batsman": {
+      "id": "d0b9057a-86e6-400d-abdc-ae8cb35a9916",
+      "name": "Nathan Lyon"
+     },
+     "dismissal": "bowled",
+     "bowler": {
+      "id": "9d42adda-9ad8-4490-955b-428fdc0a3bd2",
+      "name": "Akash Deep"
+     },
+     "dismissal-text": "b Akash Deep",
+     "r": 14,
+     "b": 28,
+     "4s": 2,
+     "6s": 1,
+     "sr": 50.0
+    },
+    {
+     "batsman": {
+      "id": "2eed464e-4b6d-492f-8f05-a75daa08694e",
+      "name": "Josh Hazlewood"
+     },
+     "dismissal": "caught",
+     "bowler": {
+      "id": "e4273bb6-76a4-45c6-a0ed-a5b6541039db",
+      "name": "R Ashwin"
+     },
+     "dismissal-text": "c Ravindra Jadeja b R Ashwin",
+     "r": 10,
+     "b": 16,
+     "4s": 0,
+     "6s": 0,
+     "sr": 62.5
+    }
+   ],
+   "bowling": [
+    {
+     "bowler": {
+      "id": "552ea2fa-54cd-46ab-99aa-ccd3bcf031a2",
+      "name": "Ravindra Jadeja"
+     },
+     "o": 16.5,
+     "m": 3,
+     "r": 36,
+     "w": 1,
+     "nb": 0,
+     "wd": 1,
+     "eco": 2.18
+    },
+    {
+     "bowler": {
+      "id": "e4273bb6-76a4-45c6-a0ed-a5b6541039db",
+      "name": "R Ashwin"
+     },
+     "o": 19.3,
+     "m": 3,
+     "r": 70,
+     "w": 3,
+     "nb": 1,
+     "wd": 0,
+     "eco": 3.63
+    },
+    {
+     "bowler": {
+      "id": "538d2ca5-c39e-458d-add1-e08f4db3353b",
+      "name": "Jasprit Bumrah"
+     },
+     "o": 14.3,
+     "m": 1,
+     "r": 34,
+     "w": 0,
+     "nb": 0,
+     "wd": 1,
+     "eco": 2.38
+    },
+    {
+     "bowler": {
+      "id": "df1945d7-0fd4-4d03-bae6-d0145d982a89",
+      "name": "Mohammed Siraj"
+     },
+     "o": 9.5,
+     "m": 3,
+     "r": 40,
+     "w": 4,
+     "nb": 1,
+     "wd": 0,
+     "eco": 4.21
+    },
+    {
+     "bowler": {
+      "id": "9d42adda-9ad8-4490-955b-428fdc0a3bd2",
+      "name": "Akash Deep"
+     },
+     "o": 18.7,
+     "m": 1,
+     "r": 63,
+     "w": 2,
+     "nb": 1,
+     "wd": 1,
+     "eco": 3.37
+    }
+   ],
+   "catching": [
+    {
+     "catcher": {
+      "id": "552ea2fa-54cd-46ab-99aa-ccd3bcf031a2",
+      "name": "Ravindra Jadeja"
+     },
+     "catch": 3,
+     "stumped": 0,
+     "runout": 0
+    },
+    {
+     "catcher": {
+      "id": "e4273bb6-76a4-45c6-a0ed-a5b6541039db",
+      "name": "R Ashwin"
+     },
+     "catch": 1,
+     "stumped": 0,
+     "runout": 0
+    },
+    {
+     "catcher": {
+      "id": "c2ba1e29-4baf-473a-8039-f769dcd6a6bc",
+      "name": "Yashasvi Jaiswal"
+     },
+     "catch": 2,
+     "stumped": 0,
+     "runout": 0
+    },
+    {
+     "catcher": {
+      "id": "c8b6d4ce-71c1-4ec6-a738-fa3cc3598730",
+      "name": "Shubman Gill"
+     },
+     "catch": 1,
+     "stumped": 0,
+     "runout": 0
+    }
+   ],
+   "extras": {
+    "r": 9,
+    "b": 1,
+    "lb": 1,
+    "w": 7,
+    "nb": 0,
+    "p": 0
+   },
+   "totals": {
+    "R": 254,
+    "O": 78.3,
+    "W": 10,
+    "RR": 3.24
+   },
+   "inning": "Australia Inning 2"
+  },
+  {
+   "batting": [
+    {
+     "batsman": {
+      "id": "08f7b606-f7a1-4351-8b06-13ade7281269",
+      "name": "Rohit Sharma"
+     },
+     "dismissal": "caught",
+     "bowler": {
+      "id": "10ec95bb-ce02-4a08-80aa-b3d898c160c9",
+      "name": "Mitchell Starc"
+     },
+     "dismissal-text": "c Nathan Lyon b Mitchell Starc",
+     "r": 43,
+     "b": 78,
+     "4s": 0,
+     "6s": 1,
+     "sr": 55.13
+    },
+    {
+     "batsman": {
+      "id": "c2ba1e29-4baf-473a-8039-f769dcd6a6bc",
+      "name": "Yashasvi Jaiswal"
+     },
+     "dismissal": "caught",
+     "bowler": {
+      "id": "d0b9057a-86e6-400d-abdc-ae8cb35a9916",
+      "name": "Nathan Lyon"
+     },
+     "dismissal-text": "c Josh Hazlewood b Nathan Lyon",
+     "r": 54,
+     "b": 120,
+     "4s": 3,
+     "6s": 0,
+     "sr": 45.0
+    },
+    {
+     "batsman": {
+      "id": "c8b6d4ce-71c1-4ec6-a738-fa3cc3598730",
+      "name": "Shubman Gill"
+     },
+     "dismissal": "lbw",
+     "bowler": {
+      "id": "2eed464e-4b6d-492f-8f05-a75daa08694e",
+      "name": "Josh Hazlewood"
+     },
+     "dismissal-text": "lbw b Josh Hazlewood",
+     "r": 52,
+     "b": 75,
+     "4s": 2,
+     "6s": 2,
+     "sr": 69.33
+    },
+    {
+     "batsman": {
+      "id": "dd77e6d5-26dc-435f-a620-2323102ed9c7",
+      "name": "Virat Kohli"
+     },
+     "dismissal": "caught",
+     "bowler": {
+      "id": "2bfd06cc-9073-43f4-957e-f95e10803728",
+      "name": "Scott Boland"
+     },
+     "dismissal-text": "c Scott Boland b Scott Boland",
+     "r": 15,
+     "b": 18,
+     "4s": 1,
+     "6s": 1,
+     "sr": 83.33
+    },
+    {
+     "batsman": {
+      "id": "b4982012-27c2-48db-b813-f4891e582618",
+      "name": "Rishabh Pant"
+     },
+     "r": 13,
+     "b": 20,
+     "4s": 0,
+     "6s": 0,
+     "sr": 65.0
+    },
+    {
+     "batsman": {
+      "id": "38b57649-a1f1-46c6-b80c-768ab2d24aa0",
+      "name": "KL Rahul"
+     },
+     "r": 10,
+     "b": 14,
+     "4s": 0,
+     "6s": 0,
+     "sr": 71.43
+    }
+   ],
+   "bowling": [
+    {
+     "bowler": {
+      "id": "10ec95bb-ce02-4a08-80aa-b3d898c160c9",
+      "name": "Mitchell Starc"
+     },
+     "o": 20.5,
+     "m": 2,
+     "r": 51,
+     "w": 1,
+     "nb": 0,
+     "wd": 1,
+     "eco": 2.49
+    },
+    {
+     "bowler": {
+      "id": "3a0cda5c-f6c3-492b-825e-d08c18dd1629",
+      "name": "Pat Cummins"
+     },
+     "o": 9.3,
+     "m": 3,
+     "r": 36,
+     "w": 0,
+     "nb": 0,
+     "wd": 1,
+     "eco": 3.87
+    },
+    {
+     "bowler": {
+      "id": "d0b9057a-86e6-400d-abdc-ae8cb35a9916",
+      "name": "Nathan Lyon"
+     },
+     "o": 8.4,
+     "m": 0,
+     "r": 40,
+     "w": 1,
+     "nb": 0,
+     "wd": 0,
+     "eco": 4.76
+    },
+    {
+     "bowler": {
+      "id": "2eed464e-4b6d-492f-8f05-a75daa08694e",
+      "name": "Josh Hazlewood"
+     },
+     "o": 4.1,
+     "m": 0,
+     "r": 12,
+     "w": 1,
+     "nb": 0,
+     "wd": 0,
+     "eco": 2.93
+    },
+    {
+     "bowler": {
+      "id": "2bfd06cc-9073-43f4-957e-f95e10803728",
+      "name": "Scott Boland"
+     },
+     "o": 10.2,
+     "m": 0,
+     "r": 45,
+     "w": 1,
+     "nb": 0,
+     "wd": 1,
+     "eco": 4.41
+    }
+   ],
+   "catching": [
+    {
+     "catcher": {
+      "id": "d0b9057a-86e6-400d-abdc-ae8cb35a9916",
+      "name": "Nathan Lyon"
+     },
+     "catch": 1,
+     "stumped": 0,
+     "runout": 0
+    },
+    {
+     "catcher": {
+      "id": "2eed464e-4b6d-492f-8f05-a75daa08694e",
+      "name": "Josh Hazlewood"
+     },
+     "catch": 1,
+     "stumped": 0,
+     "runout": 0
+    },
+    {
+     "catcher": {
+      "id": "2bfd06cc-9073-43f4-957e-f95e10803728",
+      "name": "Scott Boland"
+     },
+     "catch": 1,
+     "stumped": 0,
+     "runout": 0
+    }
+   ],
+   "extras": {
+    "r": 16,
+    "b": 1,
+    "lb": 0,
+    "w": 13,
+    "nb": 2,
+    "p": 0
+   },
+   "totals": {
+    "R": 203,
+    "O": 52.5,
+    "W": 4,
+    "RR": 3.87
+   },
+   "inning": "India Inning 2"
+  }
+ ],
+ "df086874-fd23-47f7-964b-cdccb1109622": [
+  {
+   "batting": [
+    {
+     "batsman": {
+      "id": "c30111a1-9a94-4e04-9cba-b85562c00b6e",
+      "name": "Devon Conway"
+     },
+     "dismissal": "bowled",
+     "bowler": {
+      "id": "06cb75c2-c62d-420e-a44f-3b983b8ae549",
+      "name": "Gus Atkinson"
+     },
+     "dismissal-text": "b Gus Atkinson",
+     "r": 34,
+     "b": 39,
+     "4s": 2,
+     "6s": 1,
+     "sr": 87.18
+    },
+    {
+     "batsman": {
+      "id": "782f9537-c8de-46a4-b6eb-11d376216351",
+      "name": "Will Young"
+     },
+     "dismissal": "caught",
+     "bowler": {
+      "id": "72d0e087-1272-42d3-a70b-aba4e883017f",
+      "name": "Chris Woakes"
+     },
+     "dismissal-text": "c Harry Brook b Chris Woakes",
+     "r": 37,
+     "b": 66,
+     "4s": 0,
+     "6s": 0,
+     "sr": 56.06
+    },
+    {
+     "batsman": {
+      "id": "7d7ccdc2-3cfe-4373-9bca-4ac174d7fe98",
+      "name": "Kane Williamson"
+     },
+     "dismissal": "run out",
+     "dismissal-text": "run out (Jofra Archer)",
+     "r": 51,
+     "b": 99,
+     "4s": 7,
+     "6s": 0,
+     "sr": 51.52
+    },
+    {
+     "batsman": {
+      "id": "6757f71f-b338-4667-a911-d6bb0da5468b",
+      "name": "Daryl Mitchell"
+     },
+     "dismissal": "lbw",
+     "bowler": {
+      "id": "06cb75c2-c62d-420e-a44f-3b983b8ae549",
+      "name": "Gus Atkinson"
+     },
+     "dismissal-text": "lbw b Gus Atkinson",
+     "r": 9,
+     "b": 15,
+     "4s": 0,
+     "6s": 0,
+     "sr": 60.0
+    },
+    {
+     "batsman": {
+      "id": "1f73dfeb-8f64-4842-a2e2-5f7f37468220",
+      "name": "Tom Latham"
+     },
+     "dismissal": "bowled",
+     "bowler": {
+      "id": "0567d21a-4cdd-4176-87d5-347bbf654549",
+      "name": "Adil Rashid"
+     },
+     "dismissal-text": "b Adil Rashid",
+     "r": 39,
+     "b": 46,
+     "4s": 4,
+     "6s": 0,
+     "sr": 84.78
+    },
+    {
+     "batsman": {
+      "id": "5eb6c69e-15e4-4bd3-a634-f6c7948172d2",
+      "name": "Glenn Phillips"
+     },
+     "dismissal": "stumped",
+     "bowler": {
+      "id": "06cb75c2-c62d-420e-a44f-3b983b8ae549",
+      "name": "Gus Atkinson"
+     },
+     "dismissal-text": "st Jos Buttler b Gus Atkinson",
+     "r": 13,
+     "b": 31,
+     "4s": 1,
+     "6s": 1,
+     "sr": 41.94
+    },
+    {
+     "batsman": {
+      "id": "d663b9a4-011b-4a69-8d21-0ca3065d7b35",
+      "name": "Mitchell Santner"
+     },
+     "dismissal": "lbw",
+     "bowler": {
+      "id": "06cb75c2-c62d-420e-a44f-3b983b8ae549",
+      "name": "Gus Atkinson"
+     },
+     "dismissal-text": "lbw b Gus Atkinson",
+     "r": 23,
+     "b": 30,
+     "4s": 1,
+     "6s": 1,
+     "sr": 76.67
+    },
+    {
+     "batsman": {
+      "id": "bffc73bb-1f91-4aff-bac5-002942717f4f",
+      "name": "Tim Southee"
+     },
+     "dismissal": "caught",
+     "bowler": {
+      "id": "72d0e087-1272-42d3-a70b-aba4e883017f",
+      "name": "Chris Woakes"
+     },
+     "dismissal-text": "c Joe Root b Chris Woakes",
+     "r": 14,
+     "b": 23,
+     "4s": 1,
+     "6s": 1,
+     "sr": 60.87
+    },
+    {
+     "batsman": {
+      "id": "f96b848e-6454-45de-8a88-7fee9cc7092b",
+      "name": "Matt Henry"
+     },
+     "r": 50,
+     "b": 75,
+     "4s": 1,
+     "6s": 0,
+     "sr": 66.67
+    },
+    {
+     "batsman": {
+      "id": "70a1b1f3-a098-47f7-8580-b639ad71ea04",
+      "name": "Trent Boult"
+     },
+     "r": 33,
+     "b": 36,
+     "4s": 2,
+     "6s": 1,
+     "sr": 91.67
+    }
+   ],
+   "bowling": [
+    {
+     "bowler": {
+      "id": "72d0e087-1272-42d3-a70b-aba4e883017f",
+      "name": "Chris Woakes"
+     },
+     "o": 12.4,
+     "m": 2,
+     "r": 100,
+     "w": 2,
+     "nb": 0,
+     "wd": 0,
+     "eco": 8.06
+    },
+    {
+     "bowler": {
+      "id": "a9ef3d71-a5e9-4924-a001-075f8c0d1eea",
+      "name": "Mark Wood"
+     },
+     "o": 8.4,
+     "m": 1,
+     "r": 31,
+     "w": 0,
+     "nb": 0,
+     "wd": 0,
+     "eco": 3.69
+    },
+    {
+     "bowler": {
+      "id": "0567d21a-4cdd-4176-87d5-347bbf654549",
+      "name": "Adil Rashid"
+     },
+     "o": 6.5,
+     "m": 2,
+     "r": 34,
+     "w": 1,
+     "nb": 0,
+     "wd": 0,
+     "eco": 5.23
+    },
+    {
+     "bowler": {
+      "id": "80ed13a4-316a-4dfe-ada1-6d86fd7d2f63",
+      "name": "Jofra Archer"
+     },
+     "o": 7.5,
+     "m": 1,
+     "r": 50,
+     "w": 0,
+     "nb": 0,
+     "wd": 1,
+     "eco": 6.67
+    },
+    {
+     "bowler": {
+      "id": "06cb75c2-c62d-420e-a44f-3b983b8ae549",
+      "name": "Gus Atkinson"
+     },
+     "o": 15.2,
+     "m": 0,
+     "r": 85,
+     "w": 4,
+     "nb": 0,
+     "wd": 0,
+     "eco": 5.59
+    }
+   ],
+   "catching": [
+    {
+     "catcher": {
+      "id": "5aa4ad5e-f514-4e65-89bd-dd8d4abe6dae",
+      "name": "Harry Brook"
+     },
+     "catch": 1,
+     "stumped": 0,
+     "runout": 0
+    },
+    {
+     "catcher": {
+      "id": "80ed13a4-316a-4dfe-ada1-6d86fd7d2f63",
+      "name": "Jofra Archer"
+     },
+     "catch": 0,
+     "stumped": 0,
+     "runout": 1
+    },
+    {
+     "catcher": {
+      "id": "545cc170-ff1d-4279-9a8e-020dbf59f8a5",
+      "name": "Jos Buttler"
+     },
+     "catch": 0,
+     "stumped": 1,
+     "runout": 0
+    },
+    {
+     "catcher": {
+      "id": "783254a4-db01-4350-845f-b424272127b2",
+      "name": "Joe Root"
+     },
+     "catch": 1,
+     "stumped": 0,
+     "runout": 0
+    }
+   ],
+   "extras": {
+    "r": 8,
+    "b": 3,
+    "lb": 2,
+    "w": 2,
+    "nb": 1,
+    "p": 0
+   },
+   "totals": {
+    "R": 311,
+    "O": 50,
+    "W": 8,
+    "RR": 6.22
+   },
+   "inning": "New Zealand Inning 1"
+  },
+  {
+   "batting": [
+    {
+     "batsman": {
+      "id": "8d4e2747-f93a-4ec9-8f3e-a9a607b124e0",
+      "name": "Zak Crawley"
+     },
+     "dismissal": "run out",
+     "dismissal-text": "run out (Tim Southee)",
+     "r": 25,
+     "b": 51,
+     "4s": 1,
+     "6s": 1,
+     "sr": 49.02
+    },
+    {
+     "batsman": {
+      "id": "83293444-5154-45ea-ba67-142ade402332",
+      "name": "Ben Duckett"
+     },
+     "dismissal": "stumped",
+     "bowler": {
+      "id": "bffc73bb-1f91-4aff-bac5-002942717f4f",
+      "name": "Tim Southee"
+     },
+     "dismissal-text": "st Tom Latham b Tim Southee",
+     "r": 21,
+     "b": 30,
+     "4s": 1,
+     "6s": 0,
+     "sr": 70.0
+    },
+    {
+     "batsman": {
+      "id": "e492481a-0201-447d-bdaf-3adf5f0c14d9",
+      "name": "Ollie Pope"
+     },
+     "dismissal": "lbw",
+     "bowler": {
+      "id": "d663b9a4-011b-4a69-8d21-0ca3065d7b35",
+      "name": "Mitchell Santner"
+     },
+     "dismissal-text": "lbw b Mitchell Santner",
+     "r": 8,
+     "b": 13,
+     "4s": 0,
+     "6s": 1,
+     "sr": 61.54
+    },
+    {
+     "batsman": {
+      "id": "783254a4-db01-4350-845f-b424272127b2",
+      "name": "Joe Root"
+     },
+     "dismissal": "caught",
+     "bowler": {
+      "id": "fff1976f-96a1-4af3-a7d5-ba4a8292e2d6",
+      "name": "Will O'Rourke"
+     },
+     "dismissal-text": "c Will O'Rourke b Will O'Rourke",
+     "r": 21,
+     "b": 50,
+     "4s": 2,
+     "6s": 0,
+     "sr": 42.0
+    },
+    {
+     "batsman": {
+      "id": "5aa4ad5e-f514-4e65-89bd-dd8d4abe6dae",
+      "name": "Harry Brook"
+     },
+     "dismissal": "bowled",
+     "bowler": {
+      "id": "70a1b1f3-a098-47f7-8580-b639ad71ea04",
+      "name": "Trent Boult"
+     },
+     "dismissal-text": "b Trent Boult",
+     "r": 17,
+     "b": 28,
+     "4s": 1,
+     "6s": 0,
+     "sr": 60.71
+    },
+    {
+     "batsman": {
+      "id": "545cc170-ff1d-4279-9a8e-020dbf59f8a5",
+      "name": "Jos Buttler"
+     },
+     "dismissal": "caught",
+     "bowler": {
+      "id": "f96b848e-6454-45de-8a88-7fee9cc7092b",
+      "name": "Matt Henry"
+     },
+     "dismissal-text": "c Mitchell Santner b Matt Henry",
+     "r": 27,
+     "b": 50,
+     "4s": 3,
+     "6s": 0,
+     "sr": 54.0
+    },
+    {
+     "batsman": {
+      "id": "72d0e087-1272-42d3-a70b-aba4e883017f",
+      "name": "Chris Woakes"
+     },
+     "dismissal": "bowled",
+     "bowler": {
+      "id": "f96b848e-6454-45de-8a88-7fee9cc7092b",
+      "name": "Matt Henry"
+     },
+     "dismissal-text": "b Matt Henry",
+     "r": 11,
+     "b": 18,
+     "4s": 0,
+     "6s": 1,
+     "sr": 61.11
+    },
+    {
+     "batsman": {
+      "id": "a9ef3d71-a5e9-4924-a001-075f8c0d1eea",
+      "name": "Mark Wood"
+     },
+     "dismissal": "lbw",
+     "bowler": {
+      "id": "bffc73bb-1f91-4aff-bac5-002942717f4f",
+      "name": "Tim Southee"
+     },
+     "dismissal-text": "lbw b Tim Southee",
+     "r": 60,
+     "b": 69,
+     "4s": 2,
+     "6s": 0,
+     "sr": 86.96
+    },
+    {
+     "batsman": {
+      "id": "0567d21a-4cdd-4176-87d5-347bbf654549",
+      "name": "Adil Rashid"
+     },
+     "dismissal": "bowled",
+     "bowler": {
+      "id": "d663b9a4-011b-4a69-8d21-0ca3065d7b35",
+      "name": "Mitchell Santner"
+     },
+     "dismissal-text": "b Mitchell Santner",
+     "r": 39,
+     "b": 43,
+     "4s": 0,
+     "6s": 1,
+     "sr": 90.7
+    },
+    {
+     "batsman": {
+      "id": "80ed13a4-316a-4dfe-ada1-6d86fd7d2f63",
+      "name": "Jofra Archer"
+     },
+     "dismissal": "lbw",
+     "bowler": {
+      "id": "f96b848e-6454-45de-8a88-7fee9cc7092b",
+      "name": "Matt Henry"
+     },
+     "dismissal-text": "lbw b Matt Henry",
+     "r": 52,
+     "b": 74,
+     "4s": 5,
+     "6s": 2,
+     "sr": 70.27
+    }
+   ],
+   "bowling": [
+    {
+     "bowler": {
+      "id": "d663b9a4-011b-4a69-8d21-0ca3065d7b35",
+      "name": "Mitchell Santner"
+     },
+     "o": 9.7,
+     "m": 2,
+     "r": 70,
+     "w": 2,
+     "nb": 1,
+     "wd": 1,
+     "eco": 7.22
+    },
+    {
+     "bowler": {
+      "id": "bffc73bb-1f91-4aff-bac5-002942717f4f",
+      "name": "Tim Southee"
+     },
+     "o": 12.1,
+     "m": 3,
+     "r": 86,
+     "w": 2,
+     "nb": 0,
+     "wd": 1,
+     "eco": 7.11
+    },
+    {
+     "bowler": {
+      "id": "f96b848e-6454-45de-8a88-7fee9cc7092b",
+      "name": "Matt Henry"
+     },
+     "o": 5.4,
+     "m": 3,
+     "r": 27,
+     "w": 3,
+     "nb": 0,
+     "wd": 0,
+     "eco": 5.0
+    },
+    {
+     "bowler": {
+      "id": "70a1b1f3-a098-47f7-8580-b639ad71ea04",
+      "name": "Trent Boult"
+     },
+     "o": 5.0,
+     "m": 2,
+     "r": 19,
+     "w": 1,
+     "nb": 1,
+     "wd": 1,
+     "eco": 3.8
+    },
+    {
+     "bowler": {
+      "id": "fff1976f-96a1-4af3-a7d5-ba4a8292e2d6",
+      "name": "Will O'Rourke"
+     },
+     "o": 15.0,
+     "m": 2,
+     "r": 76,
+     "w": 1,
+     "nb": 0,
+     "wd": 1,
+     "eco": 5.07
+    }
+   ],
+   "catching": [
+    {
+     "catcher": {
+      "id": "bffc73bb-1f91-4aff-bac5-002942717f4f",
+      "name": "Tim Southee"
+     },
+     "catch": 0,
+     "stumped": 0,
+     "runout": 1
+    },
+    {
+     "catcher": {
+      "id": "1f73dfeb-8f64-4842-a2e2-5f7f37468220",
+      "name": "Tom Latham"
+     },
+     "catch": 0,
+     "stumped": 1,
+     "runout": 0
+    },
+    {
+     "catcher": {
+      "id": "fff1976f-96a1-4af3-a7d5-ba4a8292e2d6",
+      "name": "Will O'Rourke"
+     },
+     "catch": 1,
+     "stumped": 0,
+     "runout": 0
+    },
+    {
+     "catcher": {
+      "id": "d663b9a4-011b-4a69-8d21-0ca3065d7b35",
+      "name": "Mitchell Santner"
+     },
+     "catch": 1,
+     "stumped": 0,
+     "runout": 0
+    }
+   ],
+   "extras": {
+    "r": 8,
+    "b": 0,
+    "lb": 0,
+    "w": 8,
+    "nb": 0,
+    "p": 0
+   },
+   "totals": {
+    "R": 289,
+    "O": 47.2,
+    "W": 10,
+    "RR": 6.12
+   },
+   "inning": "England Inning 1"
+  }
+ ],
+ "2f5dcd02-6c4a-4fd6-b30c-54f4a2a47685": [
+  {
+   "batting": [
+    {
+     "batsman": {
+      "id": "08f7b606-f7a1-4351-8b06-13ade7281269",
+      "name": "Rohit Sharma"
+     },
+     "dismissal": "bowled",
+     "bowler": {
+      "id": "b578725d-c520-4557-8854-28f0d8932b45",
+      "name": "Maheesh Theekshana"
+     },
+     "dismissal-text": "b Maheesh Theekshana",
+     "r": 25,
+     "b": 15,
+     "4s": 2,
+     "6s": 0,
+     "sr": 166.67
+    },
+    {
+     "batsman": {
+      "id": "fa6aca39-95c6-4565-bb0d-108811f49fd9",
+      "name": "Ishan Kishan"
+     },
+     "dismissal": "bowled",
+     "bowler": {
+      "id": "617e57c1-4b29-4021-b676-ec95c70c2572",
+      "name": "Deepak Chahar"
+     },
+     "dismissal-text": "b Deepak Chahar",
+     "r": 12,
+     "b": 6,
+     "4s": 1,
+     "6s": 1,
+     "sr": 200.0
+    },
+    {
+     "batsman": {
+      "id": "116929a7-6959-4660-9ed2-615d4ca1cedc",
+      "name": "Suryakumar Yadav"
+     },
+     "dismissal": "caught",
+     "bowler": {
+      "id": "846275d0-030a-4ae4-8846-e854a2e84654",
+      "name": "Matheesha Pathirana"
+     },
+     "dismissal-text": "c MS Dhoni b Matheesha Pathirana",
+     "r": 10,
+     "b": 6,
+     "4s": 1,
+     "6s": 1,
+     "sr": 166.67
+    },
+    {
+     "batsman": {
+      "id": "fdf96b2d-2bd4-4eac-a409-e6f1c0b53695",
+      "name": "Tilak Varma"
+     },
+     "dismissal": "bowled",
+     "bowler": {
+      "id": "7da4932a-f59c-42b0-8fad-4eb449c2c5c9",
+      "name": "Mustafizur Rahman"
+     },
+     "dismissal-text": "b Mustafizur Rahman",
+     "r": 22,
+     "b": 14,
+     "4s": 2,
+     "6s": 1,
+     "sr": 157.14
+    },
+    {
+     "batsman": {
+      "id": "b11abdaa-57b8-4388-aa3a-392deccc247d",
+      "name": "Nehal Wadhera"
+     },
+     "dismissal": "caught",
+     "bowler": {
+      "id": "4c08a357-8024-47dc-b956-a26e48718a56",
+      "name": "Tushar Deshpande"
+     },
+     "dismissal-text": "c Ajinkya Rahane b Tushar Deshpande",
+     "r": 11,
+     "b": 7,
+     "4s": 0,
+     "6s": 1,
+     "sr": 157.14
+    },
+    {
+     "batsman": {
+      "id": "d0dc2d7c-afdc-42eb-b2af-980c27b5217d",
+      "name": "Tim David"
+     },
+     "dismissal": "bowled",
+     "bowler": {
+      "id": "617e57c1-4b29-4021-b676-ec95c70c2572",
+      "name": "Deepak Chahar"
+     },
+     "dismissal-text": "b Deepak Chahar",
+     "r": 43,
+     "b": 40,
+     "4s": 5,
+     "6s": 0,
+     "sr": 107.5
+    },
+    {
+     "batsman": {
+      "id": "70c7f244-f398-4391-82c5-9b800292be0f",
+      "name": "Hardik Pandya"
+     },
+     "r": 14,
+     "b": 7,
+     "4s": 2,
+     "6s": 0,
+     "sr": 200.0
+    },
+    {
+     "batsman": {
+      "id": "12b1ba24-7efb-451f-977c-6216c2644173",
+      "name": "Piyush Chawla"
+     },
+     "r": 52,
+     "b": 32,
+     "4s": 3,
+     "6s": 1,
+     "sr": 162.5
+    }
+   ],
+   "bowling": [
+    {
+     "bowler": {
+      "id": "617e57c1-4b29-4021-b676-ec95c70c2572",
+      "name": "Deepak Chahar"
+     },
+     "o": 4,
+     "m": 0,
+     "r": 31,
+     "w": 2,
+     "nb": 0,
+     "wd": 1,
+     "eco": 7.75
+    },
+    {
+     "bowler": {
+      "id": "4c08a357-8024-47dc-b956-a26e48718a56",
+      "name": "Tushar Deshpande"
+     },
+     "o": 4,
+     "m": 0,
+     "r": 47,
+     "w": 1,
+     "nb": 0,
+     "wd": 1,
+     "eco": 11.75
+    },
+    {
+     "bowler": {
+      "id": "b578725d-c520-4557-8854-28f0d8932b45",
+      "name": "Maheesh Theekshana"
+     },
+     "o": 4,
+     "m": 1,
+     "r": 28,
+     "w": 1,
+     "nb": 0,
+     "wd": 0,
+     "eco": 7.0
+    },
+    {
+     "bowler": {
+      "id": "7da4932a-f59c-42b0-8fad-4eb449c2c5c9",
+      "name": "Mustafizur Rahman"
+     },
+     "o": 4,
+     "m": 0,
+     "r": 29,
+     "w": 1,
+     "nb": 0,
+     "wd": 1,
+     "eco": 7.25
+    },
+    {
+     "bowler": {
+      "id": "846275d0-030a-4ae4-8846-e854a2e84654",
+      "name": "Matheesha Pathirana"
+     },
+     "o": 4,
+     "m": 0,
+     "r": 50,
+     "w": 1,
+     "nb": 0,
+     "wd": 2,
+     "eco": 12.5
+    }
+   ],
+   "catching": [
+    {
+     "catcher": {
+      "id": "a48c9979-a58c-4150-9ba6-968d611ad37c",
+      "name": "MS Dhoni"
+     },
+     "catch": 1,
+     "stumped": 0,
+     "runout": 0
+    },
+    {
+     "catcher": {
+      "id": "b8cfada2-2daa-496d-8794-66f465893129",
+      "name": "Ajinkya Rahane"
+     },
+     "catch": 1,
+     "stumped": 0,
+     "runout": 0
+    }
+   ],
+   "extras": {
+    "r": 12,
+    "b": 2,
+    "lb": 2,
+    "w": 6,
+    "nb": 2,
+    "p": 0
+   },
+   "totals": {
+    "R": 201,
+    "O": 20,
+    "W": 6,
+    "RR": 10.05
+   },
+   "inning": "Mumbai Indians Inning 1"
+  },
+  {
+   "batting": [
+    {
+     "batsman": {
+      "id": "9fa2dda2-75d1-431d-853f-66f719e6fe2e",
+      "name": "Ruturaj Gaikwad"
+     },
+     "dismissal": "stumped",
+     "bowler": {
+      "id": "4a81c24e-62ce-458e-8961-38b296425ca6",
+      "name": "Akash Madhwal"
+     },
+     "dismissal-text": "st Ishan Kishan b Akash Madhwal",
+     "r": 24,
+     "b": 21,
+     "4s": 2,
+     "6s": 0,
+     "sr": 114.29
+    },
+    {
+     "batsman": {
+      "id": "c30111a1-9a94-4e04-9cba-b85562c00b6e",
+      "name": "Devon Conway"
+     },
+     "dismissal": "caught",
+     "bowler": {
+      "id": "4a81c24e-62ce-458e-8961-38b296425ca6",
+      "name": "Akash Madhwal"
+     },
+     "dismissal-text": "c Piyush Chawla b Akash Madhwal",
+     "r": 13,
+     "b": 7,
+     "4s": 0,
+     "6s": 0,
+     "sr": 185.71
+    },
+    {
+     "batsman": {
+      "id": "b8cfada2-2daa-496d-8794-66f465893129",
+      "name": "Ajinkya Rahane"
+     },
+     "dismissal": "caught",
+     "bowler": {
+      "id": "03eea3c5-37ed-4070-a9d5-42d3d8c66468",
+      "name": "Gerald Coetzee"
+     },
+     "dismissal-text": "c Nehal Wadhera b Gerald Coetzee",
+     "r": 25,
+     "b": 15,
+     "4s": 1,
+     "6s": 1,
+     "sr": 166.67
+    },
+    {
+     "batsman": {
+      "id": "774fed96-a648-4adb-ab56-4be332e447c0",
+      "name": "Shivam Dube"
+     },
+     "dismissal": "lbw",
+     "bowler": {
+      "id": "03eea3c5-37ed-4070-a9d5-42d3d8c66468",
+      "name": "Gerald Coetzee"
+     },
+     "dismissal-text": "lbw b Gerald Coetzee",
+     "r": 10,
+     "b": 6,
+     "4s": 0,
+     "6s": 0,
+     "sr": 166.67
+    },
+    {
+     "batsman": {
+      "id": "a48c9979-a58c-4150-9ba6-968d611ad37c",
+      "name": "MS Dhoni"
+     },
+     "dismissal": "bowled",
+     "bowler": {
+      "id": "4a81c24e-62ce-458e-8961-38b296425ca6",
+      "name": "Akash Madhwal"
+     },
+     "dismissal-text": "b Akash Madhwal",
+     "r": 21,
+     "b": 14,
+     "4s": 3,
+     "6s": 1,
+     "sr": 150.0
+    },
+    {
+     "batsman": {
+      "id": "552ea2fa-54cd-46ab-99aa-ccd3bcf031a2",
+      "name": "Ravindra Jadeja"
+     },
+     "dismissal": "bowled",
+     "bowler": {
+      "id": "4a81c24e-62ce-458e-8961-38b296425ca6",
+      "name": "Akash Madhwal"
+     },
+     "dismissal-text": "b Akash Madhwal",
+     "r": 5,
+     "b": 4,
+     "4s": 0,
+     "6s": 0,
+     "sr": 125.0
+    },
+    {
+     "batsman": {
+      "id": "617e57c1-4b29-4021-b676-ec95c70c2572",
+      "name": "Deepak Chahar"
+     },
+     "dismissal": "run out",
+     "dismissal-text": "run out (Ishan Kishan)",
+     "r": 3,
+     "b": 2,
+     "4s": 0,
+     "6s": 0,
+     "sr": 150.0
+    },
+    {
+     "batsman": {
+      "id": "4c08a357-8024-47dc-b956-a26e48718a56",
+      "name": "Tushar Deshpande"
+     },
+     "dismissal": "bowled",
+     "bowler": {
+      "id": "03eea3c5-37ed-4070-a9d5-42d3d8c66468",
+      "name": "Gerald Coetzee"
+     },
+     "dismissal-text": "b Gerald Coetzee",
+     "r": 25,
+     "b": 18,
+     "4s": 2,
+     "6s": 1,
+     "sr": 138.89
+    },
+    {
+     "batsman": {
+      "id": "b578725d-c520-4557-8854-28f0d8932b45",
+      "name": "Maheesh Theekshana"
+     },
+     "dismissal": "bowled",
+     "bowler": {
+      "id": "538d2ca5-c39e-458d-add1-e08f4db3353b",
+      "name": "Jasprit Bumrah"
+     },
+     "dismissal-text": "b Jasprit Bumrah",
+     "r": 3,
+     "b": 2,
+     "4s": 0,
+     "6s": 0,
+     "sr": 150.0
+    },
+    {
+     "batsman": {
+      "id": "7da4932a-f59c-42b0-8fad-4eb449c2c5c9",
+      "name": "Mustafizur Rahman"
+     },
+     "r": 24,
+     "b": 15,
+     "4s": 1,
+     "6s": 1,
+     "sr": 160.0
+    },
+    {
+     "batsman": {
+      "id": "846275d0-030a-4ae4-8846-e854a2e84654",
+      "name": "Matheesha Pathirana"
+     },
+     "r": 28,
+     "b": 19,
+     "4s": 1,
+     "6s": 0,
+     "sr": 147.37
+    }
+   ],
+   "bowling": [
+    {
+     "bowler": {
+      "id": "70c7f244-f398-4391-82c5-9b800292be0f",
+      "name": "Hardik Pandya"
+     },
+     "o": 4,
+     "m": 0,
+     "r": 35,
+     "w": 0,
+     "nb": 0,
+     "wd": 2,
+     "eco": 8.75
+    },
+    {
+     "bowler": {
+      "id": "12b1ba24-7efb-451f-977c-6216c2644173",
+      "name": "Piyush Chawla"
+     },
+     "o": 4,
+     "m": 0,
+     "r": 42,
+     "w": 0,
+     "nb": 1,
+     "wd": 2,
+     "eco": 10.5
+    },
+    {
+     "bowler": {
+      "id": "03eea3c5-37ed-4070-a9d5-42d3d8c66468",
+      "name": "Gerald Coetzee"
+     },
+     "o": 4,
+     "m": 0,
+     "r": 25,
+     "w": 3,
+     "nb": 0,
+     "wd": 2,
+     "eco": 6.25
+    },
+    {
+     "bowler": {
+      "id": "4a81c24e-62ce-458e-8961-38b296425ca6",
+      "name": "Akash Madhwal"
+     },
+     "o": 4,
+     "m": 0,
+     "r": 40,
+     "w": 4,
+     "nb": 1,
+     "wd": 2,
+     "eco": 10.0
+    },
+    {
+     "bowler": {
+      "id": "538d2ca5-c39e-458d-add1-e08f4db3353b",
+      "name": "Jasprit Bumrah"
+     },
+     "o": 4,
+     "m": 0,
+     "r": 38,
+     "w": 1,
+     "nb": 1,
+     "wd": 1,
+     "eco": 9.5
+    }
+   ],
+   "catching": [
+    {
+     "catcher": {
+      "id": "fa6aca39-95c6-4565-bb0d-108811f49fd9",
+      "name": "Ishan Kishan"
+     },
+     "catch": 0,
+     "stumped": 1,
+     "runout": 1
+    },
+    {
+     "catcher": {
+      "id": "12b1ba24-7efb-451f-977c-6216c2644173",
+      "name": "Piyush Chawla"
+     },
+     "catch": 1,
+     "stumped": 0,
+     "runout": 0
+    },
+    {
+     "catcher": {
+      "id": "b11abdaa-57b8-4388-aa3a-392deccc247d",
+      "name": "Nehal Wadhera"
+     },
+     "catch": 1,
+     "stumped": 0,
+     "runout": 0
+    }
+   ],
+   "extras": {
+    "r": 6,
+    "b": 0,
+    "lb": 4,
+    "w": 1,
+    "nb": 1,
+    "p": 0
+   },
+   "totals": {
+    "R": 187,
+    "O": 20,
+    "W": 9,
+    "RR": 9.35
+   },
+   "inning": "Chennai Super Kings Inning 1"
+  }
+ ],
+ "9cd062bb-994d-4095-b2ba-1cdc6dbe8a25": [
+  {
+   "batting": [
+    {
+     "batsman": {
+      "id": "5e4b0b84-6721-481f-800e-d8dc21534ea9",
+      "name": "Pathum Nissanka"
+     },
+     "dismissal": "caught",
+     "bowler": {
+      "id": "4f5d8ace-02a4-42e4-be4d-a6c7ff061631",
+      "name": "Shadab Khan"
+     },
+     "dismissal-text": "c Saim Ayub b Shadab Khan",
+     "r": 7,
+     "b": 6,
+     "4s": 1,
+     "6s": 0,
+     "sr": 116.67
+    },
+    {
+     "batsman": {
+      "id": "63159158-7de8-402c-88cb-b8018fd10768",
+      "name": "Kusal Mendis"
+     },
+     "dismissal": "caught",
+     "bowler": {
+      "id": "4f5d8ace-02a4-42e4-be4d-a6c7ff061631",
+      "name": "Shadab Khan"
+     },
+     "dismissal-text": "c Abrar Ahmed b Shadab Khan",
+     "r": 22,
+     "b": 12,
+     "4s": 0,
+     "6s": 1,
+     "sr": 183.33
+    },
+    {
+     "batsman": {
+      "id": "9007c764-947b-4c6c-9902-6618d4104ce2",
+      "name": "Charith Asalanka"
+     },
+     "dismissal": "caught",
+     "bowler": {
+      "id": "5d431f2e-e03e-4ecb-871d-a4557115a491",
+      "name": "Haris Rauf"
+     },
+     "dismissal-text": "c Babar Azam b Haris Rauf",
+     "r": 15,
+     "b": 10,
+     "4s": 1,
+     "6s": 1,
+     "sr": 150.0
+    },
+    {
+     "batsman": {
+      "id": "ac6bb3bb-f383-409b-879e-5cf3b95b211a",
+      "name": "Angelo Mathews"
+     },
+     "dismissal": "caught",
+     "bowler": {
+      "id": "60a0a183-20c9-4e07-814b-a3eb1326d748",
+      "name": "Abrar Ahmed"
+     },
+     "dismissal-text": "c Abrar Ahmed b Abrar Ahmed",
+     "r": 11,
+     "b": 6,
+     "4s": 1,
+     "6s": 0,
+     "sr": 183.33
+    },
+    {
+     "batsman": {
+      "id": "35aeed36-e4f1-4cc6-96ef-edeaee73531f",
+      "name": "Dhananjaya de Silva"
+     },
+     "dismissal": "bowled",
+     "bowler": {
+      "id": "8d6a0bd2-c55a-4185-b020-b97fe7d11308",
+      "name": "Naseem Shah"
+     },
+     "dismissal-text": "b Naseem Shah",
+     "r": 19,
+     "b": 9,
+     "4s": 0,
+     "6s": 0,
+     "sr": 211.11
+    },
+    {
+     "batsman": {
+      "id": "e5d2f7ba-6337-4942-b1b5-26b5deabac93",
+      "name": "Kamindu Mendis"
+     },
+     "dismissal": "stumped",
+     "bowler": {
+      "id": "8fce5212-9c79-4d49-848e-7884dc93c3e1",
+      "name": "Shaheen Afridi"
+     },
+     "dismissal-text": "st Mohammad Rizwan b Shaheen Afridi",
+     "r": 11,
+     "b": 9,
+     "4s": 0,
+     "6s": 1,
+     "sr": 122.22
+    },
+    {
+     "batsman": {
+      "id": "bb301298-9792-4083-b428-bc750a9eb68a",
+      "name": "Wanindu Hasaranga"
+     },
+     "dismissal": "stumped",
+     "bowler": {
+      "id": "4f5d8ace-02a4-42e4-be4d-a6c7ff061631",
+      "name": "Shadab Khan"
+     },
+     "dismissal-text": "st Mohammad Rizwan b Shadab Khan",
+     "r": 10,
+     "b": 5,
+     "4s": 0,
+     "6s": 1,
+     "sr": 200.0
+    },
+    {
+     "batsman": {
+      "id": "b578725d-c520-4557-8854-28f0d8932b45",
+      "name": "Maheesh Theekshana"
+     },
+     "dismissal": "caught",
+     "bowler": {
+      "id": "8fce5212-9c79-4d49-848e-7884dc93c3e1",
+      "name": "Shaheen Afridi"
+     },
+     "dismissal-text": "c Salman Agha b Shaheen Afridi",
+     "r": 21,
+     "b": 18,
+     "4s": 2,
+     "6s": 1,
+     "sr": 116.67
+    },
+    {
+     "batsman": {
+      "id": "8f15a874-ef07-47ea-896b-be865d297a7f",
+      "name": "Dushmantha Chameera"
+     },
+     "dismissal": "bowled",
+     "bowler": {
+      "id": "60a0a183-20c9-4e07-814b-a3eb1326d748",
+      "name": "Abrar Ahmed"
+     },
+     "dismissal-text": "b Abrar Ahmed",
+     "r": 17,
+     "b": 10,
+     "4s": 2,
+     "6s": 0,
+     "sr": 170.0
+    },
+    {
+     "batsman": {
+      "id": "846275d0-030a-4ae4-8846-e854a2e84654",
+      "name": "Matheesha Pathirana"
+     },
+     "r": 4,
+     "b": 2,
+     "4s": 0,
+     "6s": 0,
+     "sr": 200.0
+    },
+    {
+     "batsman": {
+      "id": "e81e4767-0a97-40c5-acac-831ef3a1150c",
+      "name": "Asitha Fernando"
+     },
+     "r": 12,
+     "b": 6,
+     "4s": 1,
+     "6s": 0,
+     "sr": 200.0
+    }
+   ],
+   "bowling": [
+    {
+     "bowler": {
+      "id": "4f5d8ace-02a4-42e4-be4d-a6c7ff061631",
+      "name": "Shadab Khan"
+     },
+     "o": 4,
+     "m": 0,
+     "r": 32,
+     "w": 3,
+     "nb": 0,
+     "wd": 2,
+     "eco": 8.0
+    },
+    {
+     "bowler": {
+      "id": "8fce5212-9c79-4d49-848e-7884dc93c3e1",
+      "name": "Shaheen Afridi"
+     },
+     "o": 4,
+     "m": 0,
+     "r": 18,
+     "w": 2,
+     "nb": 0,
+     "wd": 1,
+     "eco": 4.5
+    },
+    {
+     "bowler": {
+      "id": "8d6a0bd2-c55a-4185-b020-b97fe7d11308",
+      "name": "Naseem Shah"
+     },
+     "o": 4,
+     "m": 0,
+     "r": 39,
+     "w": 1,
+     "nb": 0,
+     "wd": 0,
+     "eco": 9.75
+    },
+    {
+     "bowler": {
+      "id": "5d431f2e-e03e-4ecb-871d-a4557115a491",
+      "name": "Haris Rauf"
+     },
+     "o": 4,
+     "m": 0,
+     "r": 40,
+     "w": 1,
+     "nb": 0,
+     "wd": 1,
+     "eco": 10.0
+    },
+    {
+     "bowler": {
+      "id": "60a0a183-20c9-4e07-814b-a3eb1326d748",
+      "name": "Abrar Ahmed"
+     },
+     "o": 4,
+     "m": 1,
+     "r": 17,
+     "w": 2,
+     "nb": 0,
+     "wd": 1,
+     "eco": 4.25
+    }
+   ],
+   "catching": [
+    {
+     "catcher": {
+      "id": "87794307-a7b7-4f77-9159-a6035a900a28",
+      "name": "Saim Ayub"
+     },
+     "catch": 1,
+     "stumped": 0,
+     "runout": 0
+    },
+    {
+     "catcher": {
+      "id": "60a0a183-20c9-4e07-814b-a3eb1326d748",
+      "name": "Abrar Ahmed"
+     },
+     "catch": 2,
+     "stumped": 0,
+     "runout": 0
+    },
+    {
+     "catcher": {
+      "id": "47e63191-6c81-4554-9fac-b2093c2e1414",
+      "name": "Babar Azam"
+     },
+     "catch": 1,
+     "stumped": 0,
+     "runout": 0
+    },
+    {
+     "catcher": {
+      "id": "1d83047a-66cd-486b-80aa-9df2f26cb4e2",
+      "name": "Mohammad Rizwan"
+     },
+     "catch": 0,
+     "stumped": 2,
+     "runout": 0
+    },
+    {
+     "catcher": {
+      "id": "d0f43866-2318-4fcb-b6e8-31742f05c6ff",
+      "name": "Salman Agha"
+     },
+     "catch": 1,
+     "stumped": 0,
+     "runout": 0
+    }
+   ],
+   "extras": {
+    "r": 5,
+    "b": 2,
+    "lb": 3,
+    "w": 0,
+    "nb": 2,
+    "p": 0
+   },
+   "totals": {
+    "R": 154,
+    "O": 20,
+    "W": 9,
+    "RR": 7.7
+   },
+   "inning": "Sri Lanka Inning 1"
+  },
+  {
+   "batting": [
+    {
+     "batsman": {
+      "id": "87794307-a7b7-4f77-9159-a6035a900a28",
+      "name": "Saim Ayub"
+     },
+     "dismissal": "caught",
+     "bowler": {
+      "id": "e81e4767-0a97-40c5-acac-831ef3a1150c",
+      "name": "Asitha Fernando"
+     },
+     "dismissal-text": "c Dhananjaya de Silva b Asitha Fernando",
+     "r": 48,
+     "b": 28,
+     "4s": 3,
+     "6s": 0,
+     "sr": 171.43
+    },
+    {
+     "batsman": {
+      "id": "3694e3de-e601-47dc-9415-b39f673d9c0a",
+      "name": "Abdullah Shafique"
+     },
+     "dismissal": "stumped",
+     "bowler": {
+      "id": "8f15a874-ef07-47ea-896b-be865d297a7f",
+      "name": "Dushmantha Chameera"
+     },
+     "dismissal-text": "st Kusal Mendis b Dushmantha Chameera",
+     "r": 10,
+     "b": 5,
+     "4s": 0,
+     "6s": 0,
+     "sr": 200.0
+    },
+    {
+     "batsman": {
+      "id": "47e63191-6c81-4554-9fac-b2093c2e1414",
+      "name": "Babar Azam"
+     },
+     "dismissal": "caught",
+     "bowler": {
+      "id": "e81e4767-0a97-40c5-acac-831ef3a1150c",
+      "name": "Asitha Fernando"
+     },
+     "dismissal-text": "c Pathum Nissanka b Asitha Fernando",
+     "r": 17,
+     "b": 15,
+     "4s": 1,
+     "6s": 1,
+     "sr": 113.33
+    },
+    {
+     "batsman": {
+      "id": "1d83047a-66cd-486b-80aa-9df2f26cb4e2",
+      "name": "Mohammad Rizwan"
+     },
+     "r": 13,
+     "b": 9,
+     "4s": 0,
+     "6s": 1,
+     "sr": 144.44
+    },
+    {
+     "batsman": {
+      "id": "d0f43866-2318-4fcb-b6e8-31742f05c6ff",
+      "name": "Salman Agha"
+     },
+     "r": 61,
+     "b": 33,
+     "4s": 4,
+     "6s": 3,
+     "sr": 184.85
+    }
+   ],
+   "bowling": [
+    {
+     "bowler": {
+      "id": "bb301298-9792-4083-b428-bc750a9eb68a",
+      "name": "Wanindu Hasaranga"
+     },
+     "o": 4,
+     "m": 1,
+     "r": 24,
+     "w": 0,
+     "nb": 0,
+     "wd": 0,
+     "eco": 6.0
+    },
+    {
+     "bowler": {
+      "id": "b578725d-c520-4557-8854-28f0d8932b45",
+      "name": "Maheesh Theekshana"
+     },
+     "o": 4,
+     "m": 0,
+     "r": 43,
+     "w": 0,
+     "nb": 0,
+     "wd": 1,
+     "eco": 10.75
+    },
+    {
+     "bowler": {
+      "id": "8f15a874-ef07-47ea-896b-be865d297a7f",
+      "name": "Dushmantha Chameera"
+     },
+     "o": 4,
+     "m": 0,
+     "r": 38,
+     "w": 1,
+     "nb": 0,
+     "wd": 0,
+     "eco": 9.5
+    },
+    {
+     "bowler": {
+      "id": "846275d0-030a-4ae4-8846-e854a2e84654",
+      "name": "Matheesha Pathirana"
+     },
+     "o": 4,
+     "m": 0,
+     "r": 22,
+     "w": 0,
+     "nb": 0,
+     "wd": 2,
+     "eco": 5.5
+    },
+    {
+     "bowler": {
+      "id": "e81e4767-0a97-40c5-acac-831ef3a1150c",
+      "name": "Asitha Fernando"
+     },
+     "o": 2.1,
+     "m": 1,
+     "r": 19,
+     "w": 2,
+     "nb": 0,
+     "wd": 1,
+     "eco": 9.05
+    }
+   ],
+   "catching": [
+    {
+     "catcher": {
+      "id": "35aeed36-e4f1-4cc6-96ef-edeaee73531f",
+      "name": "Dhananjaya de Silva"
+     },
+     "catch": 1,
+     "stumped": 0,
+     "runout": 0
+    },
+    {
+     "catcher": {
+      "id": "63159158-7de8-402c-88cb-b8018fd10768",
+      "name": "Kusal Mendis"
+     },
+     "catch": 0,
+     "stumped": 1,
+     "runout": 0
+    },
+    {
+     "catcher": {
+      "id": "5e4b0b84-6721-481f-800e-d8dc21534ea9",
+      "name": "Pathum Nissanka"
+     },
+     "catch": 1,
+     "stumped": 0,
+     "runout": 0
+    }
+   ],
+   "extras": {
+    "r": 9,
+    "b": 2,
+    "lb": 1,
+    "w": 6,
+    "nb": 0,
+    "p": 0
+   },
+   "totals": {
+    "R": 158,
+    "O": 18.1,
+    "W": 3,
+    "RR": 8.73
+   },
+   "inning": "Pakistan Inning 1"
+  }
+ ]
+}
