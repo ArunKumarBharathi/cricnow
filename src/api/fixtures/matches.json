@@ -1,0 +1,466 @@
+[
+  {
+    "id": "d449cbe5-5940-48be-ac10-db232597448a",
+    "name": "India vs Australia, 2nd Test",
+    "matchType": "test",
+    "status": "Day 3: Session 2 \u2014 India trail by 48 runs",
+    "venue": "M. A. Chidambaram Stadium, Chennai",
+    "date": "2026-12-01",
+    "dateTimeGMT": "2026-12-01T09:00:00",
+    "teams": [
+      "India",
+      "Australia"
+    ],
+    "teamInfo": [
+      {
+        "name": "India",
+        "shortname": "IND",
+        "img": "https://g.cricapi.com/img/teams/default.png"
+      },
+      {
+        "name": "Australia",
+        "shortname": "AUS",
+        "img": "https://g.cricapi.com/img/teams/default.png"
+      }
+    ],
+    "series_id": "1a11abcc-6840-486d-ba34-0e16691f59b9",
+    "fantasyEnabled": true,
+    "matchStarted": true,
+    "matchEnded": false,
+    "score": [
+      {
+        "r": 412,
+        "w": 10,
+        "o": 128.4,
+        "inning": "Australia Inning 1"
+      },
+      {
+        "r": 364,
+        "w": 6,
+        "o": 102.2,
+        "inning": "India Inning 1"
+      }
+    ]
+  },
+  {
+    "id": "16126aa5-1f2a-4a8d-8ac6-b8caef9c53c0",
+    "name": "Sydney Sixers vs Melbourne Stars, 11th Match",
+    "matchType": "t20",
+    "status": "Melbourne Stars need 38 runs in 24 balls",
+    "venue": "Sydney Cricket Ground",
+    "date": "2026-12-01",
+    "dateTimeGMT": "2026-12-01T09:00:00",
+    "teams": [
+      "Sydney Sixers",
+      "Melbourne Stars"
+    ],
+    "teamInfo": [
+      {
+        "name": "Sydney Sixers",
+        "shortname": "SIX",
+        "img": "https://g.cricapi.com/img/teams/default.png"
+      },
+      {
+        "name": "Melbourne Stars",
+        "shortname": "STA",
+        "img": "https://g.cricapi.com/img/teams/default.png"
+      }
+    ],
+    "series_id": "53dc6cfa-3f6f-4ceb-b752-2cda3762a5a0",
+    "fantasyEnabled": true,
+    "matchStarted": true,
+    "matchEnded": false,
+    "score": [
+      {
+        "r": 186,
+        "w": 5,
+        "o": 20,
+        "inning": "Sydney Sixers Inning 1"
+      },
+      {
+        "r": 149,
+        "w": 4,
+        "o": 16,
+        "inning": "Melbourne Stars Inning 1"
+      }
+    ]
+  },
+  {
+    "id": "58b9dee9-b674-441d-94cb-97ba84558c84",
+    "name": "MI Cape Town vs Pretoria Capitals, 6th Match",
+    "matchType": "t20",
+    "status": "MI Cape Town won the toss and elected to bowl",
+    "venue": "Newlands, Cape Town",
+    "date": "2026-12-01",
+    "dateTimeGMT": "2026-12-01T09:00:00",
+    "teams": [
+      "MI Cape Town",
+      "Pretoria Capitals"
+    ],
+    "teamInfo": [
+      {
+        "name": "MI Cape Town",
+        "shortname": "MICT",
+        "img": "https://g.cricapi.com/img/teams/default.png"
+      },
+      {
+        "name": "Pretoria Capitals",
+        "shortname": "PC",
+        "img": "https://g.cricapi.com/img/teams/default.png"
+      }
+    ],
+    "series_id": "05b04ee9-4158-49cc-93e0-8af87c4d6c65",
+    "fantasyEnabled": true,
+    "matchStarted": true,
+    "matchEnded": false,
+    "score": [
+      {
+        "r": 64,
+        "w": 2,
+        "o": 7.3,
+        "inning": "Pretoria Capitals Inning 1"
+      }
+    ]
+  },
+  {
+    "id": "09b76c9d-45ae-4d6f-9756-a1bdceb3cb90",
+    "name": "India vs Australia, 1st Test",
+    "matchType": "test",
+    "status": "India won by 6 wickets",
+    "venue": "Arun Jaitley Stadium, Delhi",
+    "date": "2026-11-24",
+    "dateTimeGMT": "2026-11-24T09:00:00",
+    "teams": [
+      "India",
+      "Australia"
+    ],
+    "teamInfo": [
+      {
+        "name": "India",
+        "shortname": "IND",
+        "img": "https://g.cricapi.com/img/teams/default.png"
+      },
+      {
+        "name": "Australia",
+        "shortname": "AUS",
+        "img": "https://g.cricapi.com/img/teams/default.png"
+      }
+    ],
+    "series_id": "1a11abcc-6840-486d-ba34-0e16691f59b9",
+    "fantasyEnabled": true,
+    "matchStarted": true,
+    "matchEnded": true,
+    "score": [
+      {
+        "r": 287,
+        "w": 10,
+        "o": 89.1,
+        "inning": "Australia Inning 1"
+      },
+      {
+        "r": 341,
+        "w": 10,
+        "o": 97.4,
+        "inning": "India Inning 1"
+      },
+      {
+        "r": 254,
+        "w": 10,
+        "o": 78.3,
+        "inning": "Australia Inning 2"
+      },
+      {
+        "r": 203,
+        "w": 4,
+        "o": 52.5,
+        "inning": "India Inning 2"
+      }
+    ],
+    "matchWinner": "India",
+    "tossWinner": "Australia",
+    "tossChoice": "bat"
+  },
+  {
+    "id": "df086874-fd23-47f7-964b-cdccb1109622",
+    "name": "England vs New Zealand, 3rd ODI",
+    "matchType": "odi",
+    "status": "New Zealand won by 22 runs",
+    "venue": "Lord's, London",
+    "date": "2026-11-22",
+    "dateTimeGMT": "2026-11-22T09:00:00",
+    "teams": [
+      "England",
+      "New Zealand"
+    ],
+    "teamInfo": [
+      {
+        "name": "England",
+        "shortname": "ENG",
+        "img": "https://g.cricapi.com/img/teams/default.png"
+      },
+      {
+        "name": "New Zealand",
+        "shortname": "NZ",
+        "img": "https://g.cricapi.com/img/teams/default.png"
+      }
+    ],
+    "series_id": "579834b4-1c96-4569-8fd6-e755ca20389b",
+    "fantasyEnabled": true,
+    "matchStarted": true,
+    "matchEnded": true,
+    "score": [
+      {
+        "r": 311,
+        "w": 8,
+        "o": 50,
+        "inning": "New Zealand Inning 1"
+      },
+      {
+        "r": 289,
+        "w": 10,
+        "o": 47.2,
+        "inning": "England Inning 1"
+      }
+    ],
+    "matchWinner": "New Zealand",
+    "tossWinner": "England",
+    "tossChoice": "bowl"
+  },
+  {
+    "id": "2f5dcd02-6c4a-4fd6-b30c-54f4a2a47685",
+    "name": "Mumbai Indians vs Chennai Super Kings, Final",
+    "matchType": "t20",
+    "status": "Mumbai Indians won by 14 runs",
+    "venue": "Narendra Modi Stadium, Ahmedabad",
+    "date": "2026-11-19",
+    "dateTimeGMT": "2026-11-19T09:00:00",
+    "teams": [
+      "Mumbai Indians",
+      "Chennai Super Kings"
+    ],
+    "teamInfo": [
+      {
+        "name": "Mumbai Indians",
+        "shortname": "MI",
+        "img": "https://g.cricapi.com/img/teams/default.png"
+      },
+      {
+        "name": "Chennai Super Kings",
+        "shortname": "CSK",
+        "img": "https://g.cricapi.com/img/teams/default.png"
+      }
+    ],
+    "series_id": "61548139-854c-4b60-9342-90b777b04ed1",
+    "fantasyEnabled": true,
+    "matchStarted": true,
+    "matchEnded": true,
+    "score": [
+      {
+        "r": 201,
+        "w": 6,
+        "o": 20,
+        "inning": "Mumbai Indians Inning 1"
+      },
+      {
+        "r": 187,
+        "w": 9,
+        "o": 20,
+        "inning": "Chennai Super Kings Inning 1"
+      }
+    ],
+    "matchWinner": "Mumbai Indians",
+    "tossWinner": "Chennai Super Kings",
+    "tossChoice": "bowl"
+  },
+  {
+    "id": "9cd062bb-994d-4095-b2ba-1cdc6dbe8a25",
+    "name": "Pakistan vs Sri Lanka, 2nd T20I",
+    "matchType": "t20",
+    "status": "Pakistan won by 7 wickets",
+    "venue": "Gaddafi Stadium, Lahore",
+    "date": "2026-11-17",
+    "dateTimeGMT": "2026-11-17T09:00:00",
+    "teams": [
+      "Pakistan",
+      "Sri Lanka"
+    ],
+    "teamInfo": [
+      {
+        "name": "Pakistan",
+        "shortname": "PAK",
+        "img": "https://g.cricapi.com/img/teams/default.png"
+      },
+      {
+        "name": "Sri Lanka",
+        "shortname": "SL",
+        "img": "https://g.cricapi.com/img/teams/default.png"
+      }
+    ],
+    "series_id": "ce8aba52-2758-420a-bbfa-9d10bff8c899",
+    "fantasyEnabled": true,
+    "matchStarted": true,
+    "matchEnded": true,
+    "score": [
+      {
+        "r": 154,
+        "w": 9,
+        "o": 20,
+        "inning": "Sri Lanka Inning 1"
+      },
+      {
+        "r": 158,
+        "w": 3,
+        "o": 18.1,
+        "inning": "Pakistan Inning 1"
+      }
+    ],
+    "matchWinner": "Pakistan",
+    "tossWinner": "Pakistan",
+    "tossChoice": "bowl"
+  },
+  {
+    "id": "6792f5f8-639e-4028-a33f-10aac9c5d18d",
+    "name": "India vs Australia, 3rd Test",
+    "matchType": "test",
+    "status": "Match not started",
+    "venue": "Eden Gardens, Kolkata",
+    "date": "2026-12-09",
+    "dateTimeGMT": "2026-12-09T09:00:00",
+    "teams": [
+      "India",
+      "Australia"
+    ],
+    "teamInfo": [
+      {
+        "name": "India",
+        "shortname": "IND",
+        "img": "https://g.cricapi.com/img/teams/default.png"
+      },
+      {
+        "name": "Australia",
+        "shortname": "AUS",
+        "img": "https://g.cricapi.com/img/teams/default.png"
+      }
+    ],
+    "series_id": "1a11abcc-6840-486d-ba34-0e16691f59b9",
+    "fantasyEnabled": true,
+    "matchStarted": false,
+    "matchEnded": false
+  },
+  {
+    "id": "d11cd213-ecc5-4a47-823e-89f196f4b079",
+    "name": "Sydney Sixers vs Melbourne Stars, 19th Match",
+    "matchType": "t20",
+    "status": "Match not started",
+    "venue": "Melbourne Cricket Ground",
+    "date": "2026-12-04",
+    "dateTimeGMT": "2026-12-04T09:00:00",
+    "teams": [
+      "Melbourne Stars",
+      "Sydney Sixers"
+    ],
+    "teamInfo": [
+      {
+        "name": "Melbourne Stars",
+        "shortname": "STA",
+        "img": "https://g.cricapi.com/img/teams/default.png"
+      },
+      {
+        "name": "Sydney Sixers",
+        "shortname": "SIX",
+        "img": "https://g.cricapi.com/img/teams/default.png"
+      }
+    ],
+    "series_id": "53dc6cfa-3f6f-4ceb-b752-2cda3762a5a0",
+    "fantasyEnabled": true,
+    "matchStarted": false,
+    "matchEnded": false
+  },
+  {
+    "id": "db371952-d01a-4bee-ba90-bbec337569c8",
+    "name": "England vs New Zealand, 1st Test",
+    "matchType": "test",
+    "status": "Match not started",
+    "venue": "Hagley Oval, Christchurch",
+    "date": "2026-12-12",
+    "dateTimeGMT": "2026-12-12T09:00:00",
+    "teams": [
+      "New Zealand",
+      "England"
+    ],
+    "teamInfo": [
+      {
+        "name": "New Zealand",
+        "shortname": "NZ",
+        "img": "https://g.cricapi.com/img/teams/default.png"
+      },
+      {
+        "name": "England",
+        "shortname": "ENG",
+        "img": "https://g.cricapi.com/img/teams/default.png"
+      }
+    ],
+    "series_id": "579834b4-1c96-4569-8fd6-e755ca20389b",
+    "fantasyEnabled": true,
+    "matchStarted": false,
+    "matchEnded": false
+  },
+  {
+    "id": "e2f01726-72ea-4085-927c-feff2e34ae17",
+    "name": "MI Cape Town vs Pretoria Capitals, 14th Match",
+    "matchType": "t20",
+    "status": "Match not started",
+    "venue": "SuperSport Park, Centurion",
+    "date": "2026-12-06",
+    "dateTimeGMT": "2026-12-06T09:00:00",
+    "teams": [
+      "Pretoria Capitals",
+      "MI Cape Town"
+    ],
+    "teamInfo": [
+      {
+        "name": "Pretoria Capitals",
+        "shortname": "PC",
+        "img": "https://g.cricapi.com/img/teams/default.png"
+      },
+      {
+        "name": "MI Cape Town",
+        "shortname": "MICT",
+        "img": "https://g.cricapi.com/img/teams/default.png"
+      }
+    ],
+    "series_id": "05b04ee9-4158-49cc-93e0-8af87c4d6c65",
+    "fantasyEnabled": true,
+    "matchStarted": false,
+    "matchEnded": false
+  },
+  {
+    "id": "b729a292-71a6-4be7-a73e-07f34a27ff8b",
+    "name": "Pakistan vs Sri Lanka, 3rd T20I",
+    "matchType": "t20",
+    "status": "Match not started",
+    "venue": "National Stadium, Karachi",
+    "date": "2026-12-03",
+    "dateTimeGMT": "2026-12-03T09:00:00",
+    "teams": [
+      "Pakistan",
+      "Sri Lanka"
+    ],
+    "teamInfo": [
+      {
+        "name": "Pakistan",
+        "shortname": "PAK",
+        "img": "https://g.cricapi.com/img/teams/default.png"
+      },
+      {
+        "name": "Sri Lanka",
+        "shortname": "SL",
+        "img": "https://g.cricapi.com/img/teams/default.png"
+      }
+    ],
+    "series_id": "ce8aba52-2758-420a-bbfa-9d10bff8c899",
+    "fantasyEnabled": true,
+    "matchStarted": false,
+    "matchEnded": false
+  }
+]

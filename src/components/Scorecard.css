@@ -1,0 +1,121 @@
+.sc__wrap {
+  display: grid;
+  gap: 20px;
+}
+
+/* Tables scroll on their own on narrow screens rather than breaking layout. */
+.sc__scroll {
+  overflow-x: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--edge) transparent;
+}
+
+.sc {
+  width: 100%;
+  min-width: 480px;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.sc th,
+.sc td {
+  padding: 9px 8px;
+  text-align: right;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.sc thead th {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--faint);
+  border-bottom: 1px solid var(--edge);
+  padding-bottom: 7px;
+}
+
+.sc thead th:first-child,
+.sc tbody th:first-child,
+.sc tfoot th:first-child { text-align: left; }
+
+.sc tbody tr + tr th,
+.sc tbody tr + tr td { border-top: 1px solid var(--hair); }
+
+.sc__name {
+  color: var(--text);
+  letter-spacing: -0.02em;
+  font-variation-settings: 'wght' 600;
+  max-width: 180px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.sc__how {
+  text-align: left !important;
+  color: var(--faint);
+  font-size: 12px;
+  max-width: 230px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.sc__runs {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.sc__notout {
+  color: var(--peri);
+  margin-left: 3px;
+}
+
+.sc__extras th,
+.sc__extras td { color: var(--dim); }
+
+.sc tfoot .sc__total th,
+.sc tfoot .sc__total td {
+  border-top: 1px solid var(--edge);
+  padding-top: 11px;
+  font-variation-settings: 'wght' 700;
+}
+
+.sc__total .sc__runs {
+  color: var(--peri);
+  font-size: 17px;
+  text-shadow: none;
+}
+
+.sc__fielding ul {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px 10px;
+}
+
+.sc__fielding li {
+  display: flex;
+  align-items: baseline;
+  gap: 7px;
+  padding: 5px 11px;
+  border: 1px solid var(--hair);
+  border-radius: var(--radius-pill);
+  font-size: 12px;
+}
+
+/* Contribution bar under each batter's run figure. 4px rounded data-end,
+   anchored to the cell's right edge so bars share a common baseline. */
+.sc__runs { position: relative; }
+
+.sc__runs-val { display: block; }
+
+.sc__contrib {
+  display: block;
+  width: 42px;
+  height: 3px;
+  margin: 4px 0 0 auto;
+}
+
+.sc__contrib .bar__fill { right: auto; left: 0; }

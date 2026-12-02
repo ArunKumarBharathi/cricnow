@@ -1,0 +1,366 @@
+@import './tokens.css';
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--void);
+  color: var(--text);
+  font-family: var(--font-ui);
+  font-variation-settings: 'wdth' 100;
+  font-size: var(--t-body);
+  line-height: 1.55;
+  letter-spacing: -0.015em;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* One flat wash at the top of the page. No blur filters and no absolutely
+   positioned orbs — those were what bled past the edges. */
+.ambient {
+  position: fixed;
+  inset: 0 0 auto;
+  height: 420px;
+  z-index: 0;
+  pointer-events: none;
+  background: radial-gradient(90% 100% at 50% 0%, rgba(155, 169, 255, 0.1), transparent 70%);
+}
+
+#root { position: relative; z-index: 1; }
+
+h1, h2, h3, h4 {
+  margin: 0;
+  font-weight: 700;
+  font-variation-settings: 'wdth' 100, 'wght' 700;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+}
+
+a { color: inherit; text-decoration: none; }
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+::selection { background: rgba(155, 169, 255, 0.3); }
+
+:focus-visible {
+  outline: 2px solid var(--peri);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* ---------------------------------------------------------- primitives */
+
+.shell {
+  width: 100%;
+  max-width: var(--shell);
+  margin: 0 auto;
+  padding: 0 var(--s-4);
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-variation-settings: normal;
+  letter-spacing: 0;
+}
+
+/* Mono HUD caption, on the portfolio's .16–.22em tracking ladder. */
+.cap {
+  font-family: var(--font-mono);
+  font-size: var(--t-cap);
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--dim);
+}
+
+.cap--quiet { color: var(--faint); letter-spacing: 0.2em; }
+
+/* The signature panel: sheen over a 170deg fill, lit top edge, deep drop. */
+.panel {
+  position: relative;
+  background: var(--sheen), var(--panel-fill);
+  border: 1px solid var(--edge);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--drop);
+}
+
+/* The one tile that leads a page. */
+.panel--lit {
+  border-color: rgba(155, 169, 255, 0.28);
+  background:
+    radial-gradient(120% 90% at 50% -20%, rgba(155, 169, 255, 0.14), transparent 62%),
+    var(--panel-fill);
+  box-shadow: 0 30px 70px -34px rgba(0, 0, 0, 0.95), var(--lift-2);
+}
+
+/* Headline with the portfolio's text→accent gradient wash. */
+.grad {
+  background: linear-gradient(100deg, var(--text) 10%, var(--peri) 96%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.page-head { margin: var(--s-7) 0 var(--s-5); }
+
+.page-title {
+  font-size: var(--t-h1);
+  letter-spacing: -0.035em;
+  margin-bottom: var(--s-2);
+}
+
+.section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--s-4);
+  margin-bottom: var(--s-4);
+}
+
+.section-head h2 {
+  font-size: var(--t-h2);
+  letter-spacing: -0.035em;
+}
+
+/* --------------------------------------------------------- bento grid */
+
+.bento {
+  display: grid;
+  gap: var(--s-3);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+}
+
+@media (min-width: 760px) {
+  .bento { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+@media (min-width: 1060px) {
+  .bento {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: var(--s-4);
+  }
+}
+
+.t-2, .t-3, .t-4, .t-6 { grid-column: span 2; }
+
+@media (min-width: 760px) {
+  .t-2 { grid-column: span 2; }
+  .t-3 { grid-column: span 2; }
+  .t-4 { grid-column: span 4; }
+  .t-6 { grid-column: span 4; }
+}
+
+@media (min-width: 1060px) {
+  .t-2 { grid-column: span 2; }
+  .t-3 { grid-column: span 3; }
+  .t-4 { grid-column: span 4; }
+  .t-6 { grid-column: span 6; }
+}
+
+/* --------------------------------------------------------------- badge */
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-mono);
+  font-size: var(--t-cap);
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  border: 1px solid var(--edge);
+  color: var(--dim);
+  white-space: nowrap;
+}
+
+.badge--live {
+  color: var(--peri);
+  border-color: rgba(155, 169, 255, 0.45);
+  background: linear-gradient(170deg, rgba(155, 169, 255, 0.2), rgba(155, 169, 255, 0.06));
+  box-shadow: 0 0 22px -6px rgba(155, 169, 255, 0.55), var(--lift-2);
+}
+
+/* Upcoming and finished are told apart by label and border weight, not by a
+   second hue — see the note in tokens.css. */
+.badge--next {
+  color: var(--text);
+  border-color: var(--edge);
+}
+
+.badge--done {
+  color: var(--faint);
+  border-color: var(--hair);
+}
+
+.badge__dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+  box-shadow: 0 0 10px currentColor;
+  animation: pulse 1.9s var(--ease) infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.45; transform: scale(0.82); }
+}
+
+/* ---------------------------------------------------------------- chip */
+
+.chip {
+  padding: 8px 15px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--edge);
+  background: rgba(255, 255, 255, 0.02);
+  color: var(--dim);
+  font-size: var(--t-sm);
+  transition: color 0.18s var(--ease), border-color 0.18s var(--ease),
+    background 0.18s var(--ease), box-shadow 0.18s var(--ease);
+}
+
+.chip:hover {
+  color: var(--text);
+  border-color: rgba(146, 186, 196, 0.32);
+  background: rgba(255, 255, 255, 0.045);
+}
+
+.chip[aria-selected='true'],
+.chip.is-active {
+  color: var(--void);
+  background: linear-gradient(170deg, var(--peri), var(--peri-deep));
+  border-color: transparent;
+  font-variation-settings: 'wght' 700;
+  box-shadow: 0 0 22px -6px rgba(155, 169, 255, 0.6), var(--lift-2);
+}
+
+.chip-row { display: flex; flex-wrap: wrap; gap: var(--s-2); }
+
+/* --------------------------------------------------------------- input */
+
+.input {
+  width: 100%;
+  padding: 12px 17px;
+  background: var(--board);
+  border: 1px solid var(--edge);
+  border-radius: var(--radius-pill);
+  color: var(--text);
+  font: inherit;
+  font-size: var(--t-sm);
+  box-shadow: var(--lift-1);
+  transition: border-color 0.18s var(--ease), box-shadow 0.18s var(--ease);
+}
+
+.input::placeholder { color: var(--faint); }
+
+.input:focus {
+  outline: none;
+  border-color: rgba(155, 169, 255, 0.5);
+  box-shadow: 0 0 22px -8px rgba(155, 169, 255, 0.5), var(--lift-1);
+}
+
+/* ---------------------------------------------------------- data bars */
+
+/* Length encodes magnitude, so the fill colour is constant across bars. */
+.bar {
+  position: relative;
+  height: 4px;
+  border-radius: var(--radius-pill);
+  background: rgba(146, 186, 196, 0.14);
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+}
+
+.bar__fill {
+  position: absolute;
+  inset: 0 auto 0 0;
+  border-radius: var(--radius-pill);
+  background: var(--peri-deep);
+}
+
+.bar__fill--bright {
+  background: linear-gradient(90deg, var(--peri-deep), var(--peri));
+  box-shadow: 0 0 12px rgba(155, 169, 255, 0.55);
+}
+
+/* --------------------------------------------------------------- state */
+
+.state {
+  display: grid;
+  place-items: center;
+  gap: var(--s-3);
+  padding: var(--s-7) var(--s-4);
+  text-align: center;
+  color: var(--dim);
+}
+
+.state h3 { color: var(--text); font-size: 18px; letter-spacing: -0.03em; }
+.state p { margin: 0; max-width: 46ch; font-size: var(--t-sm); }
+
+.spinner {
+  width: 26px;
+  height: 26px;
+  border: 2px solid var(--hair);
+  border-top-color: var(--peri);
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.skeleton {
+  background: linear-gradient(90deg, var(--panel) 25%, var(--panel-2) 50%, var(--panel) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s linear infinite;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--hair);
+}
+
+@keyframes shimmer { to { background-position: -200% 0; } }
+
+/* -------------------------------------------------------------- notice */
+
+.notice {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s-3);
+  padding: 12px 16px;
+  margin: var(--s-5) 0;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--edge);
+  background: var(--panel);
+  box-shadow: var(--lift-1);
+  color: var(--dim);
+  font-size: var(--t-sm);
+}
+
+.notice__tag {
+  flex-shrink: 0;
+  font-family: var(--font-mono);
+  font-size: var(--t-cap);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--peri);
+  padding-top: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,161 @@
+.mtable {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--s-2);
+}
+
+.mrow {
+  display: flex;
+  align-items: center;
+  gap: var(--s-5);
+  padding: 15px 18px;
+  background: var(--panel);
+  border: 1px solid var(--edge);
+  border-radius: var(--radius-md);
+  box-shadow: var(--drop-sm);
+  transition: border-color 0.2s var(--ease), box-shadow 0.2s var(--ease),
+    transform 0.2s var(--ease);
+}
+
+.mrow:hover {
+  transform: translateX(3px);
+  border-color: rgba(155, 169, 255, 0.3);
+  box-shadow: 0 0 28px -8px rgba(155, 169, 255, 0.45), var(--drop);
+}
+
+.mrow--compact { padding: 12px 15px; gap: var(--s-4); }
+
+.mrow__main {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  gap: 6px;
+}
+
+.mrow__head {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--s-2);
+}
+
+.mrow__teams {
+  font-size: var(--t-body);
+  letter-spacing: -0.03em;
+  font-variation-settings: 'wght' 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mrow--compact .mrow__teams { font-size: 14px; }
+
+.mrow__venue,
+.mrow__date {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mrow__side {
+  flex-shrink: 0;
+  display: grid;
+  gap: 5px;
+  justify-items: end;
+  text-align: right;
+  max-width: 46%;
+}
+
+.mrow__score {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 3px 12px;
+  font-size: 14px;
+  color: var(--dim);
+}
+
+/* Each innings is its own chip so a four-innings Test wraps instead of
+   forcing the row wider than the page. */
+.mrow__inn {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 4px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.mrow__inn.is-live { color: var(--peri); }
+
+.mrow__ov {
+  font-size: 10px;
+  color: var(--faint);
+  letter-spacing: 0.04em;
+}
+
+.mrow__result {
+  font-size: 12px;
+  color: var(--faint);
+  letter-spacing: -0.01em;
+}
+
+@media (max-width: 620px) {
+  .mrow {
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--s-3);
+  }
+
+  .mrow__side {
+    max-width: none;
+    justify-items: start;
+    text-align: left;
+    padding-top: var(--s-3);
+    border-top: 1px solid var(--hair);
+  }
+
+  .mrow__score { justify-content: flex-start; }
+}
+
+/* Flat rows for use inside a bento tile — the tile already supplies the
+   panel chrome, so rows reduce to hairline-separated list items. */
+.mtable--flat { gap: 0; }
+
+.mrow--flat {
+  background: none;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  padding: 13px 0;
+}
+
+.mtable--flat li + li .mrow--flat { border-top: 1px solid var(--hair); }
+
+.mrow--flat:hover {
+  transform: none;
+  background: rgba(155, 169, 255, 0.06);
+  box-shadow: none;
+  border-radius: var(--radius-sm);
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+/* In a narrow bento tile a side-by-side score crowds the title, so compact
+   flat rows always stack regardless of viewport width. */
+.mrow--compact.mrow--flat {
+  flex-direction: column;
+  align-items: stretch;
+  gap: var(--s-2);
+}
+
+.mrow--compact.mrow--flat .mrow__side {
+  max-width: none;
+  justify-items: start;
+  text-align: left;
+  padding-top: 0;
+  border-top: 0;
+}
+
+.mrow--compact.mrow--flat .mrow__score { justify-content: flex-start; }

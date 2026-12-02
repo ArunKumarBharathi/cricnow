@@ -1,0 +1,42 @@
+.strip {
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: thin;
+  scrollbar-color: var(--edge) transparent;
+  /* Bleed to the viewport edge so cards scroll past the gutter on mobile. */
+  margin: 0 -16px;
+  padding: 4px 16px 14px;
+}
+
+.strip:focus-visible {
+  outline: 1px solid rgba(155, 169, 255, 0.5);
+  outline-offset: 4px;
+  border-radius: var(--radius-md);
+}
+
+.strip::-webkit-scrollbar { height: 6px; }
+.strip::-webkit-scrollbar-track { background: transparent; }
+.strip::-webkit-scrollbar-thumb {
+  background: var(--edge);
+  border-radius: var(--radius-pill);
+}
+.strip::-webkit-scrollbar-thumb:hover { background: rgba(155, 169, 255, 0.35); }
+
+.strip__track {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(290px, 1fr);
+  gap: 13px;
+}
+
+.strip__track > * { scroll-snap-align: start; }
+
+/* Show roughly 3 cards on a wide screen, 2 on tablets, 1 on phones. */
+@media (min-width: 760px) {
+  .strip__track { grid-auto-columns: minmax(330px, 0.5fr); }
+}
+
+@media (min-width: 1040px) {
+  .strip__track { grid-auto-columns: minmax(348px, 0.333fr); }
+}
